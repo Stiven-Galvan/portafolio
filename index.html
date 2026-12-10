@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Desarrollo sitios web y automatizaciones para negocios. Prueba mis demos, explora mis proyectos y cotiza por WhatsApp.">
+<meta name="theme-color" content="#111510">
+<title>Stiven Galván | Desarrollo web, automatización e IA</title>
+<link rel="canonical" href="https://stiven-galvan.github.io/portafolio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Stiven Galván | Desarrollo web, automatización e IA">
+<meta property="og:description" content="Desarrollo sitios web y automatizaciones para negocios. Prueba mis demos, explora mis proyectos y cotiza por WhatsApp.">
+<meta property="og:url" content="https://stiven-galvan.github.io/portafolio/">
+<meta property="og:image" content="https://stiven-galvan.github.io/portafolio/marca-stiven.webp">
+<meta property="og:image:alt" content="Escultura digital verde lima sobre un marco metálico oscuro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+<header class="top"><nav class="wrap" aria-label="Principal"><a class="logo" href="#inicio" aria-label="Stiven Galván, inicio"><span class="sg" aria-hidden="true">SG</span><span class="name">Stiven Galván</span></a><div class="links"><a href="#servicios">Servicios</a><a href="#casos">Demos</a><a class="top-projects" href="#proyectos">Proyectos</a><a class="nav-cta" href="#contacto">Contacto</a></div></nav></header>
+<main id="inicio">
+<section class="hero wrap"><div><p class="label">Stiven Galván · Zipaquirá, Colombia</p><h1>De la idea a algo <strong>que funciona.</strong></h1><p class="intro">Desarrollo páginas para captar clientes, automatizo procesos que te quitan tiempo y creo piezas visuales para tus campañas. Prueba las demos y mira cómo podría funcionar en tu negocio.</p><div class="actions"><a class="btn" href="#casos">Probar las demos</a><a class="btn ghost" href="#servicios">Explorar servicios</a></div></div>
+<figure class="hero-art"><img src="./marca-stiven.webp" width="1200" height="800" alt="Escultura digital de resina lima entrelazada sobre un marco metálico oscuro" fetchpriority="high"><figcaption>Exploración visual con IA · Concepto para mi marca</figcaption></figure></section>
+<div class="band"><div class="wrap"><span>Desarrollo web</span><span>Automatización de procesos</span><span>Creación visual con IA</span></div></div>
+
+<div class="paper">
+<section class="section wrap case-section" id="casos">
+  <div class="section-head"><div><p class="label">Demostraciones interactivas</p><h2>Pruébalo tú mismo.</h2></div><p>Una academia, una marca de café y una mesa de soporte. Los tres proyectos son ficticios y funcionan con datos de ejemplo.</p></div>
+  <nav class="case-index" aria-label="Explorar demostraciones">
+    <a href="#caso-atlas"><small>Web y registro</small><strong>Academia Atlas</strong></a>
+    <a href="#caso-ladera"><small>Campaña visual con IA</small><strong>Café Ladera 72</strong></a>
+    <a href="#caso-nexo"><small>Automatización interna</small><strong>Mesa Nexo</strong></a>
+  </nav>
+
+  <article class="case case-atlas" id="caso-atlas">
+    <header class="case-intro"><p class="case-type">Página de captación + gestión de cupos</p><h3>Academia Atlas</h3><p>Una escuela de baloncesto necesita abrir cupos por categoría. La misma página muestra horarios, recibe solicitudes y le permite al equipo filtrar y exportar la lista.</p></header>
+    <div class="atlas-cover"><div><p>ATLAS BASKETBALL</p><h4>Juega tu<br>próxima temporada.</h4><a href="#demo" class="work-button">Solicitar cupo de prueba</a></div></div>
+    <div class="demo-duo" id="demo">
+      <form class="work-panel work-form" id="demo-form">
+        <h4>Inscripción de prueba</h4><p>Elige un grupo y usa un nombre ficticio.</p>
+        <label>Nombre de ejemplo<input name="person" autocomplete="off" maxlength="48" placeholder="Ej. Lucía P." required></label>
+        <label>Categoría y horario<select name="group"></select></label>
+        <button class="work-button" type="submit">Agregar a la lista</button>
+        <p id="demo-status" class="work-status" role="status"></p>
+      </form>
+      <div class="work-panel">
+        <div class="work-head"><h4>Registro de participantes</h4><button type="button" class="work-link" id="atlas-export">Descargar CSV</button></div>
+        <label>Filtrar por categoría<select id="atlas-filter"></select></label>
+        <ul class="work-list" id="demo-list"></ul>
+        <button type="button" class="work-link" id="reset-demo">Restaurar registros de prueba</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="case case-ladera" id="caso-ladera">
+    <header class="case-intro"><p class="case-type">Dirección visual + producción de piezas</p><h3>Café Ladera 72</h3><p>Una marca de café de montaña prepara su lanzamiento. La imagen conserva el verde profundo y la luz cálida, mientras cada composición cambia la jerarquía del texto y el recorte del producto.</p></header>
+    <div class="campaign-workbench">
+      <div class="campaign-tools work-panel">
+        <h4>Piezas de lanzamiento</h4>
+        <fieldset class="format-picker"><legend>Selecciona un formato</legend>
+          <label><input type="radio" name="campaign-format" value="web" data-src="./ladera-portada.jpg" data-width="1440" data-height="900" data-filename="Ladera_72_Portada_Web.jpg" data-note="Portada horizontal con titular al lado del producto." data-alt="Portada horizontal de Café Ladera 72, El origen se siente" checked>Portada web <span>1440 × 900</span></label>
+          <label><input type="radio" name="campaign-format" value="feed" data-src="./ladera-publicacion.jpg" data-width="1080" data-height="1080" data-filename="Ladera_72_Publicacion.jpg" data-note="Publicación cuadrada que pone el producto al centro y remata con un bloque editorial." data-alt="Publicación cuadrada de Café Ladera 72, El origen se siente">Publicación <span>1080 × 1080</span></label>
+          <label><input type="radio" name="campaign-format" value="story" data-src="./ladera-historia.jpg" data-width="864" data-height="1536" data-filename="Ladera_72_Historia.jpg" data-note="Historia vertical con titular arriba y el producto en un encuadre más cercano." data-alt="Historia vertical de Café Ladera 72, El origen se siente">Historia <span>864 × 1536</span></label>
+        </fieldset>
+        <p id="campaign-note">Portada horizontal con espacio para el titular junto al producto.</p>
+        <a id="campaign-download" class="work-button" href="./ladera-portada.jpg" download="Ladera_72_Portada_Web.jpg">Descargar pieza</a>
+      </div>
+      <figure class="campaign-display"><img id="campaign-piece" src="./ladera-portada.jpg" width="1440" height="900" loading="lazy" alt="Portada de Café Ladera 72 con el titular El origen se siente"></figure>
+    </div>
+  </article>
+
+  <article class="case case-nexo" id="caso-nexo">
+    <header class="case-intro"><p class="case-type">Mesa de servicio + trazabilidad</p><h3>Mesa Nexo</h3><p>Un equipo atiende solicitudes de tres sedes. Busca un caso, ábrelo y avánzalo de recibido a resuelto para ver cómo cambian los indicadores y su historial.</p></header>
+    <div class="nexo-board">
+      <div class="nexo-head"><h4>Centro de solicitudes</h4><span>Entorno de prueba</span></div>
+      <div class="nexo-metrics" aria-label="Totales por estado">
+        <div><strong id="nexo-new">0</strong><span>Recibidas</span></div>
+        <div><strong id="nexo-active">0</strong><span>En curso</span></div>
+        <div><strong id="nexo-done">0</strong><span>Resueltas</span></div>
+      </div>
+      <div class="nexo-workspace">
+        <div class="work-panel">
+          <div class="work-filters"><label>Buscar caso<input type="search" id="nexo-query" placeholder="ID, asunto o sede"></label><label>Estado<select id="nexo-filter"><option value="">Todos</option><option value="0">Recibidas</option><option value="1">En curso</option><option value="2">Resueltas</option></select></label></div>
+          <ul id="nexo-list" class="work-list"></ul>
+          <button type="button" class="work-link" id="reset-nexo">Restaurar casos de prueba</button>
+        </div>
+        <div class="work-panel nexo-detail">
+          <p class="case-type" id="nexo-reference"></p>
+          <h4 id="nexo-title"></h4><p id="nexo-meta"></p><p id="nexo-description"></p>
+          <button class="work-button" id="nexo-next" type="button"></button>
+          <p id="nexo-status" class="work-status" role="status"></p>
+          <h5>Historial del caso</h5><ol id="nexo-history"></ol>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+<section class="section wrap" id="proyectos"><div class="section-head"><div><p class="label">Portafolio</p><h2>Trabajo seleccionado</h2></div><p>Proyectos escolares, una app personal y una exploración visual que muestran cómo convierto una idea en algo que puedes ver o probar.</p></div>
+<div class="projects">
+<article class="project"><p class="type">Desarrollo web</p><h3>Formulario de admisiones</h3><p>Un flujo web para recibir solicitudes y organizar la información que revisa el equipo de admisiones.</p></article>
+<article class="project"><p class="type">Automatización</p><h3>Calificador de pruebas</h3><p>Una herramienta que procesa respuestas y genera un informe PDF con fortalezas y puntos de refuerzo.</p></article>
+<article class="project"><p class="type">Software escolar</p><h3>Orientación escolar</h3><p>Proyecto para gestionar remisiones, observaciones, historial y accesos según el rol del usuario.</p></article>
+<article class="project"><p class="type">Desarrollo móvil</p><h3>FocusApp</h3><p>Proyecto de organización personal con agenda, tareas y recordatorios, desarrollado con Expo y Supabase.</p></article>
+<article class="project"><p class="type">Creación visual con IA</p><h3>Portada de marca personal</h3><p>Concepto visual de resina lima y metal oscuro. La portada de esta página muestra cómo una dirección de color, material e iluminación se traduce en una pieza de marca.</p></article>
+</div>
+</section></div>
+<section class="wrap section" id="servicios">
+  <div class="section-head">
+    <div><p class="label">Servicios</p><h2>¿Qué puedo hacer por tu negocio?</h2></div>
+    <p>Puedo construir la página con la que te conocen tus clientes, el sistema que tu equipo usa para atenderlos y las piezas visuales con las que presentas tu próximo lanzamiento.</p>
+  </div>
+  <nav class="catalog-nav" aria-label="Categorías de servicios"><a href="#web">Web y productos digitales</a><a href="#operaciones">Automatización y sistemas internos</a><a href="#visual">Imagen y contenido con IA</a><a href="#documentos">Presentaciones y materiales de trabajo</a></nav>
+  <aside class="catalog-feature">
+    <div><p class="label">Creación visual con IA</p><h3>De una referencia a una pieza lista para usar.</h3><p>Defino contigo lo que debe comunicar la imagen, preparo una dirección visual y adapto el resultado al lugar donde se va a ver. La portada de esta web es un ejemplo del concepto aplicado a una marca.</p><a class="btn" href="#visual">Ver servicios visuales</a></div>
+    <figure><img src="./marca-stiven.webp" width="1200" height="800" loading="lazy" alt="Concepto de marca con resina lima y metal oscuro"></figure>
+  </aside>
+
+  <section class="catalog-group" id="web">
+    <header><h3>Web y productos digitales</h3><p>Páginas públicas para vender o recibir solicitudes y herramientas que tu equipo puede usar por dentro.</p></header>
+    <div class="offers">
+    <article class="offer">
+      <p class="offer-label">Páginas para negocios</p>
+      <h4>Una web para que te entiendan y te contacten.</h4>
+      <p>Si explicas lo mismo por WhatsApp todos los días, reúne servicios, horarios, preguntas frecuentes y formas de contacto en una página diseñada para celular.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Página adaptable a celular, secciones de servicios y los enlaces de contacto acordados.</p>
+        <p><strong>Ejemplo</strong> Una escuela deportiva que explica sus categorías, horarios y cómo reservar un cupo.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Páginas para negocios" aria-label="Consultar por Páginas para negocios">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Portafolios profesionales</p>
+      <h4>Muestra qué haces con proyectos que se puedan explorar.</h4>
+      <p>Organizo tus mejores trabajos alrededor del problema que resolviste y el resultado, con una ruta clara para que te escriban o vean tu perfil profesional.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Portada, casos de trabajo, perfil y enlaces profesionales.</p>
+        <p><strong>Ejemplo</strong> Un fotógrafo que quiere enviar un mismo enlace con su trabajo y sus servicios.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Portafolios profesionales" aria-label="Consultar por Portafolios profesionales">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Páginas para eventos y campañas</p>
+      <h4>Dale al lanzamiento un lugar propio.</h4>
+      <p>Preparo una página enfocada en una sola acción, como registrarse, solicitar información o conocer la programación. Puedo llevar a la página la misma línea visual que uses en redes.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Página de campaña con información, llamada a la acción y conexión al registro acordado.</p>
+        <p><strong>Ejemplo</strong> Un curso que necesita explicar a quién va dirigido y recoger solicitudes.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Páginas para eventos y campañas" aria-label="Consultar por Páginas para eventos y campañas">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Prototipos web y móviles</p>
+      <h4>Prueba cómo se usaría tu idea antes de desarrollar todo.</h4>
+      <p>Si aún estás definiendo el producto, podemos probar las pantallas principales y la secuencia de acciones con datos de ejemplo. Así tu equipo puede decir qué le sirve y qué falta.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Prototipo navegable y descripción del flujo cubierto.</p>
+        <p><strong>Ejemplo</strong> Una app para organizar citas, tareas o solicitudes de un equipo.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Prototipos web y móviles" aria-label="Consultar por Prototipos web y móviles">Consultar por este servicio</a>
+    </article></div>
+  </section>
+  <section class="catalog-group" id="operaciones">
+    <header><h3>Automatización y sistemas internos</h3><p>Para equipos que hoy reparten el trabajo entre chats, hojas y documentos.</p></header>
+    <div class="offers">
+    <article class="offer">
+      <p class="offer-label">Formularios e inscripciones</p>
+      <h4>Recoge los datos una vez y mantén la lista al día.</h4>
+      <p>Puedo configurar preguntas, campos obligatorios y respuestas según el tipo de solicitud. Lo que se diligencia queda organizado en un registro que el equipo puede consultar.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Formulario, lista de trabajo y explicación de uso.</p>
+        <p><strong>Ejemplo</strong> Inscripciones, admisiones, solicitudes de servicio o encuestas internas.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Formularios e inscripciones" aria-label="Consultar por Formularios e inscripciones">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Paneles y seguimiento de casos</p>
+      <h4>Que cada responsable sepa qué está pendiente.</h4>
+      <p>Diseño un flujo con estados, filtros y responsables para que el equipo pueda localizar un registro y consultar lo que ha pasado con él. Según el alcance, puedo incorporar accesos por rol.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Panel de consulta, flujo de estados y permisos definidos para el proyecto.</p>
+        <p><strong>Ejemplo</strong> Seguimiento de remisiones, solicitudes o casos de atención.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Paneles y seguimiento de casos" aria-label="Consultar por Paneles y seguimiento de casos">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Reportes e informes PDF</p>
+      <h4>Genera el documento a partir de la información que ya recogiste.</h4>
+      <p>Si tu equipo vuelve a escribir datos para cada informe, podemos definir una plantilla y alimentarla con los campos y resultados que ya tiene en su registro.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Plantilla, generación del PDF y un ejemplo verificado.</p>
+        <p><strong>Ejemplo</strong> Informe de una prueba, constancia o resumen de una actividad.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Reportes e informes PDF" aria-label="Consultar por Reportes e informes PDF">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Inventarios y registros de equipos</p>
+      <h4>Consulta qué tienes, qué salió y quién lo recibió.</h4>
+      <p>Monto un registro sencillo de artículos, cantidades, entradas, salidas o préstamos. Se pueden incluir filtros o alertas visuales cuando un artículo requiere atención.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Registro consultable con movimientos y campos ajustados al proceso.</p>
+        <p><strong>Ejemplo</strong> Material didáctico, equipos prestados o inventario básico de un negocio.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Inventarios y registros de equipos" aria-label="Consultar por Inventarios y registros de equipos">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Tableros de datos y hojas de cálculo</p>
+      <h4>Encuentra rápido lo que tu equipo necesita revisar.</h4>
+      <p>Organizo una hoja de trabajo con campos consistentes, filtros, fórmulas y un resumen visual. Si ya existe una base, puedo revisar cómo se pueden ordenar sus columnas y categorías.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Hoja estructurada y tablero con los indicadores acordados.</p>
+        <p><strong>Ejemplo</strong> Control de inscripciones por grupo, asistencia o solicitudes por estado.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Tableros de datos y hojas de cálculo" aria-label="Consultar por Tableros de datos y hojas de cálculo">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Calificación y retroalimentación</p>
+      <h4>Pasa de respuestas sueltas a un resultado que se pueda explicar.</h4>
+      <p>Puedo configurar una clave de respuestas y reglas de calificación que tu equipo defina, organizar resultados por área y preparar un informe para revisión.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Flujo de calificación, resultados por criterio e informe de muestra.</p>
+        <p><strong>Ejemplo</strong> Una academia que quiere entregar resultados de una evaluación diagnóstica.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Calificación y retroalimentación" aria-label="Consultar por Calificación y retroalimentación">Consultar por este servicio</a>
+    </article></div>
+  </section>
+  <section class="catalog-group" id="visual">
+    <header><h3>Imagen y contenido con IA</h3><p>Estoy ampliando mi formación en IA aplicada a la creación visual. Trabajo el concepto, el estilo y los formatos para que cada pieza tenga un uso claro.</p></header>
+    <div class="offers">
+    <article class="offer">
+      <p class="offer-label">Imágenes para campañas y productos</p>
+      <h4>Traduce una idea en una imagen que puedas presentar.</h4>
+      <p>Parto del público, el mensaje y las referencias. Defino ambiente, color, materiales e iluminación para generar propuestas y ajustar la que mejor sirva al objetivo.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Imágenes finales en los tamaños y formatos acordados.</p>
+        <p><strong>Ejemplo</strong> Un lanzamiento que necesita conceptos de fondo, ambiente o puesta en escena.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Imágenes para campañas y productos" aria-label="Consultar por Imágenes para campañas y productos">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Portadas y piezas para redes</p>
+      <h4>Mantén la misma línea visual en distintos formatos.</h4>
+      <p>Diseño portadas, banners y piezas de apoyo que compartan jerarquía, color y tono. Puedo adaptar una pieza base a formatos cuadrados, verticales y horizontales.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Piezas listas para publicar y adaptaciones pactadas.</p>
+        <p><strong>Ejemplo</strong> Un evento que necesita portada, anuncio vertical y banner para su página.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Portadas y piezas para redes" aria-label="Consultar por Portadas y piezas para redes">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Retoque y variaciones visuales</p>
+      <h4>Prepara el mismo material para usos diferentes.</h4>
+      <p>Puedo ajustar encuadre y fondo, proponer cambios de ambiente o crear variantes para que compares una dirección visual antes de escogerla.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Versiones finales de la pieza original según el encargo.</p>
+        <p><strong>Ejemplo</strong> Una portada con dos tratamientos de color o una imagen adaptada a una presentación.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Retoque y variaciones visuales" aria-label="Consultar por Retoque y variaciones visuales">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Guiones, carruseles y contenido corto</p>
+      <h4>Explica una idea en una secuencia que se pueda grabar.</h4>
+      <p>Trabajo el gancho, el orden de las escenas y el cierre. También puedo preparar el texto de un carrusel y los visuales de apoyo para un video o publicación.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Guion, secuencia visual y las piezas acordadas.</p>
+        <p><strong>Ejemplo</strong> Un video que muestra cómo funciona un servicio o una demo de producto.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Guiones, carruseles y contenido corto" aria-label="Consultar por Guiones, carruseles y contenido corto">Consultar por este servicio</a>
+    </article></div>
+  </section>
+  <section class="catalog-group" id="documentos">
+    <header><h3>Presentaciones y materiales de trabajo</h3><p>Para explicar, enseñar o presentar un proyecto con materiales que puedas seguir usando.</p></header>
+    <div class="offers">
+    <article class="offer">
+      <p class="offer-label">Presentaciones y propuestas</p>
+      <h4>Lleva tu idea a una reunión con un orden claro.</h4>
+      <p>Organizo lo que quieres contar, preparo la secuencia de diapositivas y diseño los apoyos visuales. Si vas a exponer, podemos incluir un guion ajustado al tiempo disponible.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Presentación editable y guion cuando haga parte del alcance.</p>
+        <p><strong>Ejemplo</strong> Una propuesta comercial, capacitación de equipo o exposición de proyecto.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Presentaciones y propuestas" aria-label="Consultar por Presentaciones y propuestas">Consultar por este servicio</a>
+    </article>
+    <article class="offer">
+      <p class="offer-label">Formatos editables y guías</p>
+      <h4>Deja listo el material que tu equipo usa todo el año.</h4>
+      <p>Puedo convertir un proceso en una plantilla o guía fácil de diligenciar y actualizar. El resultado puede llevar campos, ejemplos y una estructura compatible con tu manera de trabajar.</p>
+      <details>
+        <summary>Entrega y ejemplo</summary>
+        <p><strong>Qué recibes</strong> Formato editable en Word, Excel o PDF, según el uso acordado.</p>
+        <p><strong>Ejemplo</strong> Formatos de asistencia, listas de comprobación o guías para nuevos usuarios.</p>
+      </details>
+    <a class="offer-contact" href="#contacto" data-service="Formatos editables y guías" aria-label="Consultar por Formatos editables y guías">Consultar por este servicio</a>
+    </article></div>
+  </section>
+  <section class="service-callout" aria-labelledby="combinar">
+    <header><h3 id="combinar">Así se pueden combinar los servicios</h3><p>Tres ejemplos de cómo arrancar con un proyecto completo.</p></header>
+    <div class="project-combos">
+      <article><h4>Abre inscripciones</h4><p>Página con horarios y cupos, formulario, lista de inscritos y piezas para anunciar la apertura.</p><a href="#caso-atlas">Ver Academia Atlas</a></article>
+      <article><h4>Lanza una campaña</h4><p>Concepto visual, imagen de portada, adaptaciones para redes y una página con la información del lanzamiento.</p><a href="#caso-ladera">Ver Café Ladera 72</a></article>
+      <article><h4>Ordena un proceso interno</h4><p>Registro de solicitudes, responsables y estados desde un panel, con un informe PDF para el cierre de cada caso.</p><a href="#caso-nexo">Probar Mesa Nexo</a></article>
+    </div>
+    <a class="btn" href="#contacto">Preparar mi consulta</a>
+  </section>
+</section>
+<section class="contact wrap" id="contacto"><div><p class="label">Contacto</p><h2>Cuéntame qué quieres hacer.</h2><p>Cuéntame cómo haces esa tarea hoy, qué resultado necesitas y para cuándo. Si tienes ejemplos, capturas o una idea de estilo, inclúyelos. Con eso puedo proponerte qué haríamos, qué recibirías y cuánto costaría.</p><ul class="contact-channels">
+<li>WhatsApp <a href="https://wa.me/573115911019">+57 311 591 1019</a></li>
+<li>Correo <a href="mailto:galvanalejandro32@outlook.com">galvanalejandro32@outlook.com</a></li>
+<li>GitHub <a href="https://github.com/Stiven-Galvan">Stiven-Galvan</a></li>
+</ul></div>
+<div class="brief"><h3>Prepara tu consulta</h3><textarea id="brief-text" aria-label="Consulta de proyecto" rows="3">Hola, Stiven. Tengo [negocio o proyecto] y necesito [página, automatización o piezas visuales]. Ahora lo manejo así: [situación actual]. Quiero lograr [resultado] para [fecha].</textarea><div class="contact-actions">
+<a class="btn" id="send-whatsapp" href="https://wa.me/573115911019">Enviar por WhatsApp</a>
+<a class="btn ghost" id="send-email" href="mailto:galvanalejandro32@outlook.com?subject=Consulta%20de%20proyecto">Abrir correo</a>
+<button class="btn ghost" id="copy-brief" type="button">Copiar consulta</button>
+</div><p class="status" id="copy-status" role="status"></p></div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>Stiven Galván · Zipaquirá, Colombia</span><a href="#inicio">Volver arriba</a></div></footer>
+<script src="./portafolio.js"></script>
+</body>
+</html>
