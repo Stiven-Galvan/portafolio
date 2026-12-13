@@ -3,335 +3,819 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Desarrollo sitios web y automatizaciones para negocios. Prueba mis demos, explora mis proyectos y cotiza por WhatsApp.">
-<meta name="theme-color" content="#111510">
-<title>Stiven Galván | Desarrollo web, automatización e IA</title>
-<link rel="canonical" href="https://stiven-galvan.github.io/portafolio/">
+<meta name="theme-color" content="#10110f">
+<meta name="description" content="Portafolio de Stiven Galván. Desarrollo web, automatización y dirección visual con IA desde Zipaquirá, Colombia.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
-<meta property="og:title" content="Stiven Galván | Desarrollo web, automatización e IA">
-<meta property="og:description" content="Desarrollo sitios web y automatizaciones para negocios. Prueba mis demos, explora mis proyectos y cotiza por WhatsApp.">
-<meta property="og:url" content="https://stiven-galvan.github.io/portafolio/">
-<meta property="og:image" content="https://stiven-galvan.github.io/portafolio/marca-stiven.webp">
-<meta property="og:image:alt" content="Escultura digital verde lima sobre un marco metálico oscuro">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="stylesheet" href="./estilos.css">
+<meta property="og:title" content="Stiven Galván — Desarrollo web, automatización e IA">
+<meta property="og:description" content="Explora mi trabajo y prueba las demos de desarrollo web, automatización y dirección visual.">
+<link rel="canonical" href="https://stiven-galvan.github.io/portafolio/">
+<title>Stiven Galván — Desarrollo web, automatización e IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  color-scheme: dark;
+  --bg:#10110f; --panel:#181b15; --text:#f2f2e8; --muted:#b6bbae;
+  --line:#3a4032; --lime:#d5ff52; --display:'Space Grotesk',system-ui,sans-serif;
+  --body:'Manrope',system-ui,sans-serif; --wrap:min(1320px,calc(100% - 104px));
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font:500 1rem/1.65 var(--body); }
+a { color:inherit; text-underline-offset:.25em; }
+button,input,select,textarea { font:inherit; }
+button { cursor:pointer; }
+:focus-visible { outline:2px solid var(--lime); outline-offset:5px; }
+::selection { color:var(--bg); background:var(--lime); }
+h1,h2,h3,p,figure { margin:0; }
+.wrap { width:var(--wrap); margin-inline:auto; }
+section[id] { scroll-margin-top:86px; }
+.skip { position:fixed; z-index:20; top:12px; left:12px; transform:translateY(-180%); }
+.skip:focus { transform:none; }
+.site-head { position:sticky; top:0; z-index:5; background:#10110fed; border-bottom:1px solid #d5ff5224; }
+.nav { display:flex; justify-content:space-between; align-items:center; gap:20px; min-height:70px; }
+.logo { display:inline-flex; align-items:center; gap:11px; font:700 1.1rem/1 var(--display); text-decoration:none; white-space:nowrap; }
+.monogram { display:grid; place-items:center; width:39px; height:39px; color:var(--bg); background:var(--lime); font-weight:700; letter-spacing:-.13em; padding-right:2px; }
+.nav-links { display:flex; align-items:center; gap:clamp(13px,3vw,43px); }
+.nav-links a { text-decoration:none; color:var(--muted); font-size:.89rem; }
+.nav-links a:hover { color:var(--lime); }
+.nav-links .nav-contact { color:var(--text); border:1px solid var(--line); padding:7px 13px; }
+.hero { min-height:min(810px,calc(100svh - 70px)); position:relative; display:grid; align-items:center; isolation:isolate; overflow:hidden; }
+.hero::before { content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#10110f 0%,#10110ff5 22%,#10110f70 49%,transparent 72%); pointer-events:none; }
+.scenery { position:fixed; z-index:-1; inset:0; pointer-events:none; background:radial-gradient(ellipse at 74% 44%,#343b18 0%,#1b2112 18%,#10110f 60%); }
+.scenery:not(.has-3d) canvas { visibility:hidden; }
+.scenery canvas { display:block; width:100%; height:100%; }
+.hero .scenery { z-index:-2; }
+.fallback { position:absolute; top:50%; left:73%; width:min(44vw,625px); aspect-ratio:1; translate:-50% -50%; display:grid; place-items:center; filter:drop-shadow(0 0 65px #a7c13d35); }
+.fallback i { position:absolute; width:82%; height:52%; border-radius:50%; border:clamp(10px,3.2vw,48px) solid transparent; background:linear-gradient(#202518,#0c1009) padding-box,conic-gradient(from 5deg,#404b2d,#edf7d7,#49533c,#14190e,#d5ff52,#353c2b) border-box; mask:radial-gradient(ellipse closest-side,transparent 64%,#000 68%); rotate:-30deg; }
+.fallback i:nth-child(2) { rotate:31deg; scale:.86 1.33; }
+.fallback i:nth-child(3) { rotate:85deg; scale:.64 1.02; }
+.has-3d .fallback { display:none; }
+.hero-frame { padding-block:94px 75px; pointer-events:none; position:relative; }
+.hero-frame a { pointer-events:auto; }
+.eyebrow { display:flex; align-items:center; gap:11px; color:var(--lime); font:700 .81rem/1.4 var(--display); letter-spacing:.095em; text-transform:uppercase; }
+.eyebrow::before { content:''; width:27px; height:1px; background:currentColor; flex:none; }
+h1,h2,h3 { font-family:var(--display); font-weight:700; line-height:.98; letter-spacing:-.072em; }
+h1 { font-size:clamp(4rem,8.6vw,9.5rem); margin-block:19px 23px; }
+h1 span { display:block; color:var(--lime); }
+.hero-copy { max-width:440px; color:var(--muted); font-size:clamp(1rem,1.4vw,1.2rem); }
+.actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:26px; }
+.button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:10px 17px; border:1px solid var(--lime); color:var(--bg); background:var(--lime); text-decoration:none; font-weight:800; transition:background .24s,color .24s,border-color .24s,translate .24s; }
+.button:hover { background:#edffad; border-color:#edffad; translate:0 -3px; }
+.button.alt { background:#10110f85; color:var(--text); border-color:#626b51; }
+.button.alt:hover { color:var(--lime); border-color:var(--lime); }
+.loader { position:absolute; top:24px; right:clamp(22px,4vw,52px); width:160px; padding:10px 12px; background:#10110fed; border:1px solid var(--line); color:var(--muted); font-size:.76rem; }
+.loader progress { width:100%; height:6px; accent-color:var(--lime); display:block; margin-top:8px; }
+.band,.section,.footer { position:relative; z-index:1; }
+.band { border-block:1px solid var(--line); background:#171c12; }
+.band .wrap { display:flex; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; padding-block:14px; color:var(--lime); font:600 .88rem/1.4 var(--display); }
+.section { padding-block:clamp(64px,9vw,144px); background:#10110fed; border-bottom:1px solid var(--line); }
+.section:nth-of-type(even) { background:#131711ed; }
+.section-head { display:grid; grid-template-columns:1.15fr .65fr; align-items:end; gap:24px; margin-bottom:38px; }
+h2 { font-size:clamp(2.75rem,6.2vw,6.6rem); margin-top:12px; }
+h3 { font-size:clamp(1.65rem,2.9vw,3rem); }
+.section-head>p,.about-copy,.card p,.case-study p,.contact-copy,.demo-panel>p { color:var(--muted); max-width:58ch; }
+.about-grid { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(25px,6vw,100px); }
+.about-copy { font-size:clamp(1rem,1.65vw,1.23rem); }
+.about-copy p+p { margin-top:16px; }
+.services { border-top:1px solid var(--line); }
+.services details { border-bottom:1px solid var(--line); }
+.services summary { cursor:pointer; display:flex; justify-content:space-between; align-items:center; min-height:53px; gap:15px; list-style:none; font-weight:800; }
+.services summary::-webkit-details-marker { display:none; }
+.services summary::after { content:'+'; color:var(--lime); font:600 1.4rem var(--display); }
+.services details[open] summary::after { content:'−'; }
+.service-list { list-style:none; padding:0 0 16px; margin:0; display:grid; gap:8px; }
+.service-list a,.text-link { color:var(--lime); font-weight:700; }
+.service-list a:hover,.text-link:hover { color:var(--text); }
+.showcase { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.card { min-width:0; display:flex; flex-direction:column; padding:13px; border:1px solid var(--line); background:var(--panel); transition:border-color .3s,translate .3s; }
+.card:hover,.card:focus-within { border-color:var(--lime); translate:0 -5px; }
+.card-body { padding:16px 7px 10px; display:grid; gap:10px; flex:1; align-content:start; }
+.card-body .text-link { margin-top:auto; }
+.tag { color:var(--lime); font:600 .78rem/1.4 var(--display); text-transform:uppercase; letter-spacing:.075em; }
+.art { display:grid; place-items:center; min-height:195px; aspect-ratio:1.48; overflow:hidden; isolation:isolate; position:relative; }
+.art-atlas { background:radial-gradient(at 70% 65%,#253f64,#0b1425 68%); }
+.court { position:absolute; width:79%; height:65%; border:2px solid #95b6dd9c; transform:perspective(250px) rotateX(29deg) rotateZ(-14deg); }
+.court::before,.court::after { content:''; position:absolute; left:50%; top:50%; translate:-50% -50%; }
+.court::before { width:2px; height:100%; background:#95b6dd9c; }
+.court::after { width:32%; aspect-ratio:1; border:2px solid #95b6dd9c; border-radius:50%; }
+.ball { z-index:1; width:28%; aspect-ratio:1; border-radius:50%; background:repeating-linear-gradient(98deg,transparent 0 29%,#3e190e 30% 32%,transparent 33% 70%),radial-gradient(circle at 32% 24%,#ffbe62,#cb5e25 54%,#422012); box-shadow:18px 22px 30px #050a17; }
+.art-ladera { background:radial-gradient(ellipse at 53% 43%,#6e663e,#243d27 52%,#111e17 85%); }
+.pack { display:grid; place-items:center; width:35%; height:68%; color:#263a27; background:linear-gradient(108deg,#958153,#ecd7a1 28%,#c1a875 82%,#8b7946); border-radius:5px 5px 11px 11px; box-shadow:14px 22px 34px #080f0b; rotate:-11deg; font:700 clamp(.72rem,1.7vw,1.4rem)/.94 var(--display); text-align:center; }
+.art-nexo { background:radial-gradient(ellipse at 43% 34%,#2f4631,#142316 62%,#0d1b13); }
+.mini-panel { width:75%; padding:13px; rotate:-8deg; background:#16251a; border:1px solid #6f936b; color:#d7f5b6; font:600 .76rem var(--display); box-shadow:12px 15px 30px #0a120b; }
+.mini-panel span { display:block; margin:8px 0; height:3px; width:65%; background:#587252; }
+.mini-panel span:nth-child(2) { width:84%; background:#a5cb7c; }
+.case-grid { margin-top:28px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.case-study { border:1px solid var(--line); padding:18px; }
+.case-study h3 { font-size:1.48rem; margin:7px 0 8px; }
+.contact-grid { display:grid; grid-template-columns:1fr .9fr; gap:clamp(25px,6vw,100px); }
+.contact-copy { margin-top:17px; }
+.contact-form,.demo-panel { padding:clamp(16px,3vw,34px); background:var(--panel); border:1px solid var(--line); }
+label { display:grid; gap:5px; font-weight:700; }
+input,select,textarea { width:100%; min-width:0; padding:9px 10px; border:1px solid #59644f; border-radius:0; background:var(--bg); color:var(--text); }
+textarea { resize:vertical; min-height:128px; }
+.status { min-height:1.6em; color:var(--lime); margin-top:9px; }
+.footer { background:#0d100c; }
+.footer .wrap { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; padding-block:26px; }
+.footer p { color:var(--muted); }
+dialog { color:var(--text); background:var(--panel); border:1px solid #697556; width:min(660px,calc(100% - 26px)); max-height:85svh; padding:0; overflow:auto; }
+dialog::backdrop { background:#050703d9; }
+.dialog-nav { display:flex; justify-content:space-between; align-items:center; gap:15px; padding:13px 17px; border-bottom:1px solid var(--line); }
+.dialog-close { padding:5px 10px; border:1px solid var(--line); background:var(--bg); color:var(--text); }
+.demo-panel { display:grid; gap:13px; border:0; }
+.demo-panel[hidden] { display:none; }
+.demo-panel ul,.demo-panel ol { padding-left:24px; margin:0; }
+.demo-panel .actions { margin-top:0; }
+.demo-panel .actions>* { min-width:0; }
+.demo-form { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.demo-form .button { justify-self:start; }
+.demo-panel :disabled { opacity:.6; cursor:default; }
+.campaign { min-height:180px; max-width:100%; width:min(100%,420px); object-fit:contain; margin-inline:auto; }
+.cursor { display:none; position:fixed; z-index:11; left:0; top:0; width:20px; height:20px; border:1px solid var(--lime); border-radius:50%; pointer-events:none; opacity:.75; translate:-50% -50%; transition:scale .2s,background .2s; }
+.cursor.active { scale:1.55; background:#d5ff522b; }
+@media(pointer:fine) and (prefers-reduced-motion:no-preference) { .cursor.tracking { display:block; } }
+@media(max-width:900px) {
+  :root { --wrap:calc(100% - 52px); }
+  .hero { min-height:660px; }
+  .showcase { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .nav-links { gap:13px; }
+}
+@media(max-width:630px) {
+  :root { --wrap:calc(100% - 34px); }
+  .nav { min-height:59px; gap:9px; }
+  .logo .name { display:none; }
+  .monogram { width:32px; height:32px; }
+  .nav-links a { font-size:.79rem; }
+  .hero { align-items:end; min-height:min(730px,max(685px,calc(100svh - 59px))); }
+  .hero::before { background:linear-gradient(180deg,transparent 14%,#10110f10 35%,#10110fc9 62%,#10110f 96%); }
+  .scenery { background:radial-gradient(ellipse at 51% 30%,#333e15,#10110f 53%); }
+  .fallback { left:50%; top:29%; width:min(87vw,370px); }
+  .hero-frame { padding-block:275px 42px; }
+  h1 { font-size:clamp(3.05rem,12.5vw,5.5rem); margin-block:12px 14px; }
+  .section-head,.about-grid,.showcase,.contact-grid,.case-grid { grid-template-columns:1fr; }
+  .section-head { gap:14px; }
+  .art { min-height:170px; max-height:240px; }
+  .loader { top:12px; width:140px; }
+}
+@media(max-width:380px) {
+  .nav-links { gap:8px; }
+  .nav-links .nav-contact { padding-inline:6px; }
+  .demo-form { grid-template-columns:1fr; }
+}
+@keyframes enter { from { opacity:0; translate:0 18px; } to { opacity:1; translate:none; } }
+@media(prefers-reduced-motion:no-preference) {
+  .hero-frame>* { animation:enter .75s both; }
+  .hero-frame>:nth-child(2) { animation-delay:.08s; }
+  .hero-frame>:nth-child(3) { animation-delay:.16s; }
+  .hero-frame>:nth-child(4) { animation-delay:.24s; }
+  .reveal.seen { animation:enter .65s both; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { animation:none!important; transition:none!important; }
+  .button:hover,.card:hover { translate:none; }
+}
+</style>
 </head>
 <body>
-<header class="top"><nav class="wrap" aria-label="Principal"><a class="logo" href="#inicio" aria-label="Stiven Galván, inicio"><span class="sg" aria-hidden="true">SG</span><span class="name">Stiven Galván</span></a><div class="links"><a href="#servicios">Servicios</a><a href="#casos">Demos</a><a class="top-projects" href="#proyectos">Proyectos</a><a class="nav-cta" href="#contacto">Contacto</a></div></nav></header>
-<main id="inicio">
-<section class="hero wrap"><div><p class="label">Stiven Galván · Zipaquirá, Colombia</p><h1>De la idea a algo <strong>que funciona.</strong></h1><p class="intro">Desarrollo páginas para captar clientes, automatizo procesos que te quitan tiempo y creo piezas visuales para tus campañas. Prueba las demos y mira cómo podría funcionar en tu negocio.</p><div class="actions"><a class="btn" href="#casos">Probar las demos</a><a class="btn ghost" href="#servicios">Explorar servicios</a></div></div>
-<figure class="hero-art"><img src="./marca-stiven.webp" width="1200" height="800" alt="Escultura digital de resina lima entrelazada sobre un marco metálico oscuro" fetchpriority="high"><figcaption>Exploración visual con IA · Concepto para mi marca</figcaption></figure></section>
-<div class="band"><div class="wrap"><span>Desarrollo web</span><span>Automatización de procesos</span><span>Creación visual con IA</span></div></div>
-
-<div class="paper">
-<section class="section wrap case-section" id="casos">
-  <div class="section-head"><div><p class="label">Demostraciones interactivas</p><h2>Pruébalo tú mismo.</h2></div><p>Una academia, una marca de café y una mesa de soporte. Los tres proyectos son ficticios y funcionan con datos de ejemplo.</p></div>
-  <nav class="case-index" aria-label="Explorar demostraciones">
-    <a href="#caso-atlas"><small>Web y registro</small><strong>Academia Atlas</strong></a>
-    <a href="#caso-ladera"><small>Campaña visual con IA</small><strong>Café Ladera 72</strong></a>
-    <a href="#caso-nexo"><small>Automatización interna</small><strong>Mesa Nexo</strong></a>
+<a class="skip button" href="#inicio">Saltar al contenido</a>
+<header class="site-head">
+  <nav class="nav wrap" aria-label="Navegación principal">
+    <a class="logo" href="#inicio" aria-label="Stiven Galván, inicio"><span class="monogram" aria-hidden="true">SG</span><span class="name">Stiven Galván</span></a>
+    <div class="nav-links"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a class="nav-contact" href="#contacto">Contacto</a></div>
   </nav>
-
-  <article class="case case-atlas" id="caso-atlas">
-    <header class="case-intro"><p class="case-type">Página de captación + gestión de cupos</p><h3>Academia Atlas</h3><p>Una escuela de baloncesto necesita abrir cupos por categoría. La misma página muestra horarios, recibe solicitudes y le permite al equipo filtrar y exportar la lista.</p></header>
-    <div class="atlas-cover"><div><p>ATLAS BASKETBALL</p><h4>Juega tu<br>próxima temporada.</h4><a href="#demo" class="work-button">Solicitar cupo de prueba</a></div></div>
-    <div class="demo-duo" id="demo">
-      <form class="work-panel work-form" id="demo-form">
-        <h4>Inscripción de prueba</h4><p>Elige un grupo y usa un nombre ficticio.</p>
-        <label>Nombre de ejemplo<input name="person" autocomplete="off" maxlength="48" placeholder="Ej. Lucía P." required></label>
-        <label>Categoría y horario<select name="group"></select></label>
-        <button class="work-button" type="submit">Agregar a la lista</button>
-        <p id="demo-status" class="work-status" role="status"></p>
-      </form>
-      <div class="work-panel">
-        <div class="work-head"><h4>Registro de participantes</h4><button type="button" class="work-link" id="atlas-export">Descargar CSV</button></div>
-        <label>Filtrar por categoría<select id="atlas-filter"></select></label>
-        <ul class="work-list" id="demo-list"></ul>
-        <button type="button" class="work-link" id="reset-demo">Restaurar registros de prueba</button>
-      </div>
+</header>
+<main id="inicio">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scenery" id="scenery" aria-hidden="true"><div class="fallback"><i></i><i></i><i></i></div></div>
+    <div class="loader" id="loader" hidden><span id="load-label">Preparando la escena 3D</span><progress id="load-progress" aria-labelledby="load-label" max="100" value="0"></progress></div>
+    <div class="hero-frame wrap">
+      <p class="eyebrow">Stiven Galván · Zipaquirá, Colombia</p>
+      <h1 id="hero-title">De la idea a algo<span>que funciona.</span></h1>
+      <p class="hero-copy">Desarrollo sitios web para captar clientes, automatizo tareas de tu equipo y creo piezas visuales para tus campañas.</p>
+      <div class="actions"><a class="button" href="#proyectos">Explorar proyectos</a><a class="button alt" href="#contacto">Hablemos de tu idea</a></div>
     </div>
-  </article>
-
-  <article class="case case-ladera" id="caso-ladera">
-    <header class="case-intro"><p class="case-type">Dirección visual + producción de piezas</p><h3>Café Ladera 72</h3><p>Una marca de café de montaña prepara su lanzamiento. La imagen conserva el verde profundo y la luz cálida, mientras cada composición cambia la jerarquía del texto y el recorte del producto.</p></header>
-    <div class="campaign-workbench">
-      <div class="campaign-tools work-panel">
-        <h4>Piezas de lanzamiento</h4>
-        <fieldset class="format-picker"><legend>Selecciona un formato</legend>
-          <label><input type="radio" name="campaign-format" value="web" data-src="./ladera-portada.jpg" data-width="1440" data-height="900" data-filename="Ladera_72_Portada_Web.jpg" data-note="Portada horizontal con titular al lado del producto." data-alt="Portada horizontal de Café Ladera 72, El origen se siente" checked>Portada web <span>1440 × 900</span></label>
-          <label><input type="radio" name="campaign-format" value="feed" data-src="./ladera-publicacion.jpg" data-width="1080" data-height="1080" data-filename="Ladera_72_Publicacion.jpg" data-note="Publicación cuadrada que pone el producto al centro y remata con un bloque editorial." data-alt="Publicación cuadrada de Café Ladera 72, El origen se siente">Publicación <span>1080 × 1080</span></label>
-          <label><input type="radio" name="campaign-format" value="story" data-src="./ladera-historia.jpg" data-width="864" data-height="1536" data-filename="Ladera_72_Historia.jpg" data-note="Historia vertical con titular arriba y el producto en un encuadre más cercano." data-alt="Historia vertical de Café Ladera 72, El origen se siente">Historia <span>864 × 1536</span></label>
-        </fieldset>
-        <p id="campaign-note">Portada horizontal con espacio para el titular junto al producto.</p>
-        <a id="campaign-download" class="work-button" href="./ladera-portada.jpg" download="Ladera_72_Portada_Web.jpg">Descargar pieza</a>
-      </div>
-      <figure class="campaign-display"><img id="campaign-piece" src="./ladera-portada.jpg" width="1440" height="900" loading="lazy" alt="Portada de Café Ladera 72 con el titular El origen se siente"></figure>
-    </div>
-  </article>
-
-  <article class="case case-nexo" id="caso-nexo">
-    <header class="case-intro"><p class="case-type">Mesa de servicio + trazabilidad</p><h3>Mesa Nexo</h3><p>Un equipo atiende solicitudes de tres sedes. Busca un caso, ábrelo y avánzalo de recibido a resuelto para ver cómo cambian los indicadores y su historial.</p></header>
-    <div class="nexo-board">
-      <div class="nexo-head"><h4>Centro de solicitudes</h4><span>Entorno de prueba</span></div>
-      <div class="nexo-metrics" aria-label="Totales por estado">
-        <div><strong id="nexo-new">0</strong><span>Recibidas</span></div>
-        <div><strong id="nexo-active">0</strong><span>En curso</span></div>
-        <div><strong id="nexo-done">0</strong><span>Resueltas</span></div>
-      </div>
-      <div class="nexo-workspace">
-        <div class="work-panel">
-          <div class="work-filters"><label>Buscar caso<input type="search" id="nexo-query" placeholder="ID, asunto o sede"></label><label>Estado<select id="nexo-filter"><option value="">Todos</option><option value="0">Recibidas</option><option value="1">En curso</option><option value="2">Resueltas</option></select></label></div>
-          <ul id="nexo-list" class="work-list"></ul>
-          <button type="button" class="work-link" id="reset-nexo">Restaurar casos de prueba</button>
-        </div>
-        <div class="work-panel nexo-detail">
-          <p class="case-type" id="nexo-reference"></p>
-          <h4 id="nexo-title"></h4><p id="nexo-meta"></p><p id="nexo-description"></p>
-          <button class="work-button" id="nexo-next" type="button"></button>
-          <p id="nexo-status" class="work-status" role="status"></p>
-          <h5>Historial del caso</h5><ol id="nexo-history"></ol>
+  </section>
+  <div class="band"><div class="wrap"><span>Desarrollo web</span><span>Automatización de procesos</span><span>Dirección visual con IA</span></div></div>
+  <section class="section" id="sobre-mi" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head reveal"><div><p class="eyebrow">Sobre mí</p><h2 id="about-title">Software para el trabajo de todos los días.</h2></div></div>
+      <div class="about-grid reveal">
+        <div class="about-copy"><p>Soy Stiven Galván, técnico auxiliar en Desarrollo de Software. He creado herramientas para inscripciones, calificación de pruebas y seguimiento de casos, además de prototipos móviles y piezas para campañas.</p><p>Empiezo por entender cómo trabajas hoy. A partir de ahí puedo construir una página, un flujo de trabajo o una demo que puedas probar con tu equipo.</p></div>
+        <div class="services" aria-label="Servicios">
+          <details open><summary>Web y productos digitales</summary><ul class="service-list">
+            <li><a href="#contacto" data-service="Páginas para negocios">Páginas para negocios</a></li><li><a href="#contacto" data-service="Portafolios profesionales">Portafolios profesionales</a></li><li><a href="#contacto" data-service="Páginas para eventos y campañas">Páginas para eventos y campañas</a></li><li><a href="#contacto" data-service="Prototipos web y móviles">Prototipos web y móviles</a></li>
+          </ul></details>
+          <details><summary>Automatización y sistemas internos</summary><ul class="service-list">
+            <li><a href="#contacto" data-service="Formularios e inscripciones">Formularios e inscripciones</a></li><li><a href="#contacto" data-service="Paneles y seguimiento de casos">Paneles y seguimiento de casos</a></li><li><a href="#contacto" data-service="Reportes e informes PDF">Reportes e informes PDF</a></li><li><a href="#contacto" data-service="Inventarios y registros">Inventarios y registros</a></li><li><a href="#contacto" data-service="Tableros y hojas de cálculo">Tableros y hojas de cálculo</a></li><li><a href="#contacto" data-service="Calificación y retroalimentación">Calificación y retroalimentación</a></li>
+          </ul></details>
+          <details><summary>Imagen y contenido con IA</summary><ul class="service-list">
+            <li><a href="#contacto" data-service="Imágenes para campañas y productos">Imágenes para campañas y productos</a></li><li><a href="#contacto" data-service="Portadas y piezas para redes">Portadas y piezas para redes</a></li><li><a href="#contacto" data-service="Retoque y variaciones visuales">Retoque y variaciones visuales</a></li><li><a href="#contacto" data-service="Guiones, carruseles y contenido corto">Guiones, carruseles y contenido corto</a></li>
+          </ul></details>
+          <details><summary>Presentaciones y materiales de trabajo</summary><ul class="service-list">
+            <li><a href="#contacto" data-service="Presentaciones y propuestas">Presentaciones y propuestas</a></li><li><a href="#contacto" data-service="Formatos editables y guías">Formatos editables y guías</a></li>
+          </ul></details>
         </div>
       </div>
     </div>
-  </article>
-</section>
-<section class="section wrap" id="proyectos"><div class="section-head"><div><p class="label">Portafolio</p><h2>Trabajo seleccionado</h2></div><p>Proyectos escolares, una app personal y una exploración visual que muestran cómo convierto una idea en algo que puedes ver o probar.</p></div>
-<div class="projects">
-<article class="project"><p class="type">Desarrollo web</p><h3>Formulario de admisiones</h3><p>Un flujo web para recibir solicitudes y organizar la información que revisa el equipo de admisiones.</p></article>
-<article class="project"><p class="type">Automatización</p><h3>Calificador de pruebas</h3><p>Una herramienta que procesa respuestas y genera un informe PDF con fortalezas y puntos de refuerzo.</p></article>
-<article class="project"><p class="type">Software escolar</p><h3>Orientación escolar</h3><p>Proyecto para gestionar remisiones, observaciones, historial y accesos según el rol del usuario.</p></article>
-<article class="project"><p class="type">Desarrollo móvil</p><h3>FocusApp</h3><p>Proyecto de organización personal con agenda, tareas y recordatorios, desarrollado con Expo y Supabase.</p></article>
-<article class="project"><p class="type">Creación visual con IA</p><h3>Portada de marca personal</h3><p>Concepto visual de resina lima y metal oscuro. La portada de esta página muestra cómo una dirección de color, material e iluminación se traduce en una pieza de marca.</p></article>
-</div>
-</section></div>
-<section class="wrap section" id="servicios">
-  <div class="section-head">
-    <div><p class="label">Servicios</p><h2>¿Qué puedo hacer por tu negocio?</h2></div>
-    <p>Puedo construir la página con la que te conocen tus clientes, el sistema que tu equipo usa para atenderlos y las piezas visuales con las que presentas tu próximo lanzamiento.</p>
-  </div>
-  <nav class="catalog-nav" aria-label="Categorías de servicios"><a href="#web">Web y productos digitales</a><a href="#operaciones">Automatización y sistemas internos</a><a href="#visual">Imagen y contenido con IA</a><a href="#documentos">Presentaciones y materiales de trabajo</a></nav>
-  <aside class="catalog-feature">
-    <div><p class="label">Creación visual con IA</p><h3>De una referencia a una pieza lista para usar.</h3><p>Defino contigo lo que debe comunicar la imagen, preparo una dirección visual y adapto el resultado al lugar donde se va a ver. La portada de esta web es un ejemplo del concepto aplicado a una marca.</p><a class="btn" href="#visual">Ver servicios visuales</a></div>
-    <figure><img src="./marca-stiven.webp" width="1200" height="800" loading="lazy" alt="Concepto de marca con resina lima y metal oscuro"></figure>
-  </aside>
-
-  <section class="catalog-group" id="web">
-    <header><h3>Web y productos digitales</h3><p>Páginas públicas para vender o recibir solicitudes y herramientas que tu equipo puede usar por dentro.</p></header>
-    <div class="offers">
-    <article class="offer">
-      <p class="offer-label">Páginas para negocios</p>
-      <h4>Una web para que te entiendan y te contacten.</h4>
-      <p>Si explicas lo mismo por WhatsApp todos los días, reúne servicios, horarios, preguntas frecuentes y formas de contacto en una página diseñada para celular.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Página adaptable a celular, secciones de servicios y los enlaces de contacto acordados.</p>
-        <p><strong>Ejemplo</strong> Una escuela deportiva que explica sus categorías, horarios y cómo reservar un cupo.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Páginas para negocios" aria-label="Consultar por Páginas para negocios">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Portafolios profesionales</p>
-      <h4>Muestra qué haces con proyectos que se puedan explorar.</h4>
-      <p>Organizo tus mejores trabajos alrededor del problema que resolviste y el resultado, con una ruta clara para que te escriban o vean tu perfil profesional.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Portada, casos de trabajo, perfil y enlaces profesionales.</p>
-        <p><strong>Ejemplo</strong> Un fotógrafo que quiere enviar un mismo enlace con su trabajo y sus servicios.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Portafolios profesionales" aria-label="Consultar por Portafolios profesionales">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Páginas para eventos y campañas</p>
-      <h4>Dale al lanzamiento un lugar propio.</h4>
-      <p>Preparo una página enfocada en una sola acción, como registrarse, solicitar información o conocer la programación. Puedo llevar a la página la misma línea visual que uses en redes.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Página de campaña con información, llamada a la acción y conexión al registro acordado.</p>
-        <p><strong>Ejemplo</strong> Un curso que necesita explicar a quién va dirigido y recoger solicitudes.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Páginas para eventos y campañas" aria-label="Consultar por Páginas para eventos y campañas">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Prototipos web y móviles</p>
-      <h4>Prueba cómo se usaría tu idea antes de desarrollar todo.</h4>
-      <p>Si aún estás definiendo el producto, podemos probar las pantallas principales y la secuencia de acciones con datos de ejemplo. Así tu equipo puede decir qué le sirve y qué falta.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Prototipo navegable y descripción del flujo cubierto.</p>
-        <p><strong>Ejemplo</strong> Una app para organizar citas, tareas o solicitudes de un equipo.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Prototipos web y móviles" aria-label="Consultar por Prototipos web y móviles">Consultar por este servicio</a>
-    </article></div>
   </section>
-  <section class="catalog-group" id="operaciones">
-    <header><h3>Automatización y sistemas internos</h3><p>Para equipos que hoy reparten el trabajo entre chats, hojas y documentos.</p></header>
-    <div class="offers">
-    <article class="offer">
-      <p class="offer-label">Formularios e inscripciones</p>
-      <h4>Recoge los datos una vez y mantén la lista al día.</h4>
-      <p>Puedo configurar preguntas, campos obligatorios y respuestas según el tipo de solicitud. Lo que se diligencia queda organizado en un registro que el equipo puede consultar.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Formulario, lista de trabajo y explicación de uso.</p>
-        <p><strong>Ejemplo</strong> Inscripciones, admisiones, solicitudes de servicio o encuestas internas.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Formularios e inscripciones" aria-label="Consultar por Formularios e inscripciones">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Paneles y seguimiento de casos</p>
-      <h4>Que cada responsable sepa qué está pendiente.</h4>
-      <p>Diseño un flujo con estados, filtros y responsables para que el equipo pueda localizar un registro y consultar lo que ha pasado con él. Según el alcance, puedo incorporar accesos por rol.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Panel de consulta, flujo de estados y permisos definidos para el proyecto.</p>
-        <p><strong>Ejemplo</strong> Seguimiento de remisiones, solicitudes o casos de atención.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Paneles y seguimiento de casos" aria-label="Consultar por Paneles y seguimiento de casos">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Reportes e informes PDF</p>
-      <h4>Genera el documento a partir de la información que ya recogiste.</h4>
-      <p>Si tu equipo vuelve a escribir datos para cada informe, podemos definir una plantilla y alimentarla con los campos y resultados que ya tiene en su registro.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Plantilla, generación del PDF y un ejemplo verificado.</p>
-        <p><strong>Ejemplo</strong> Informe de una prueba, constancia o resumen de una actividad.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Reportes e informes PDF" aria-label="Consultar por Reportes e informes PDF">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Inventarios y registros de equipos</p>
-      <h4>Consulta qué tienes, qué salió y quién lo recibió.</h4>
-      <p>Monto un registro sencillo de artículos, cantidades, entradas, salidas o préstamos. Se pueden incluir filtros o alertas visuales cuando un artículo requiere atención.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Registro consultable con movimientos y campos ajustados al proceso.</p>
-        <p><strong>Ejemplo</strong> Material didáctico, equipos prestados o inventario básico de un negocio.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Inventarios y registros de equipos" aria-label="Consultar por Inventarios y registros de equipos">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Tableros de datos y hojas de cálculo</p>
-      <h4>Encuentra rápido lo que tu equipo necesita revisar.</h4>
-      <p>Organizo una hoja de trabajo con campos consistentes, filtros, fórmulas y un resumen visual. Si ya existe una base, puedo revisar cómo se pueden ordenar sus columnas y categorías.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Hoja estructurada y tablero con los indicadores acordados.</p>
-        <p><strong>Ejemplo</strong> Control de inscripciones por grupo, asistencia o solicitudes por estado.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Tableros de datos y hojas de cálculo" aria-label="Consultar por Tableros de datos y hojas de cálculo">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Calificación y retroalimentación</p>
-      <h4>Pasa de respuestas sueltas a un resultado que se pueda explicar.</h4>
-      <p>Puedo configurar una clave de respuestas y reglas de calificación que tu equipo defina, organizar resultados por área y preparar un informe para revisión.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Flujo de calificación, resultados por criterio e informe de muestra.</p>
-        <p><strong>Ejemplo</strong> Una academia que quiere entregar resultados de una evaluación diagnóstica.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Calificación y retroalimentación" aria-label="Consultar por Calificación y retroalimentación">Consultar por este servicio</a>
-    </article></div>
-  </section>
-  <section class="catalog-group" id="visual">
-    <header><h3>Imagen y contenido con IA</h3><p>Estoy ampliando mi formación en IA aplicada a la creación visual. Trabajo el concepto, el estilo y los formatos para que cada pieza tenga un uso claro.</p></header>
-    <div class="offers">
-    <article class="offer">
-      <p class="offer-label">Imágenes para campañas y productos</p>
-      <h4>Traduce una idea en una imagen que puedas presentar.</h4>
-      <p>Parto del público, el mensaje y las referencias. Defino ambiente, color, materiales e iluminación para generar propuestas y ajustar la que mejor sirva al objetivo.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Imágenes finales en los tamaños y formatos acordados.</p>
-        <p><strong>Ejemplo</strong> Un lanzamiento que necesita conceptos de fondo, ambiente o puesta en escena.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Imágenes para campañas y productos" aria-label="Consultar por Imágenes para campañas y productos">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Portadas y piezas para redes</p>
-      <h4>Mantén la misma línea visual en distintos formatos.</h4>
-      <p>Diseño portadas, banners y piezas de apoyo que compartan jerarquía, color y tono. Puedo adaptar una pieza base a formatos cuadrados, verticales y horizontales.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Piezas listas para publicar y adaptaciones pactadas.</p>
-        <p><strong>Ejemplo</strong> Un evento que necesita portada, anuncio vertical y banner para su página.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Portadas y piezas para redes" aria-label="Consultar por Portadas y piezas para redes">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Retoque y variaciones visuales</p>
-      <h4>Prepara el mismo material para usos diferentes.</h4>
-      <p>Puedo ajustar encuadre y fondo, proponer cambios de ambiente o crear variantes para que compares una dirección visual antes de escogerla.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Versiones finales de la pieza original según el encargo.</p>
-        <p><strong>Ejemplo</strong> Una portada con dos tratamientos de color o una imagen adaptada a una presentación.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Retoque y variaciones visuales" aria-label="Consultar por Retoque y variaciones visuales">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Guiones, carruseles y contenido corto</p>
-      <h4>Explica una idea en una secuencia que se pueda grabar.</h4>
-      <p>Trabajo el gancho, el orden de las escenas y el cierre. También puedo preparar el texto de un carrusel y los visuales de apoyo para un video o publicación.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Guion, secuencia visual y las piezas acordadas.</p>
-        <p><strong>Ejemplo</strong> Un video que muestra cómo funciona un servicio o una demo de producto.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Guiones, carruseles y contenido corto" aria-label="Consultar por Guiones, carruseles y contenido corto">Consultar por este servicio</a>
-    </article></div>
-  </section>
-  <section class="catalog-group" id="documentos">
-    <header><h3>Presentaciones y materiales de trabajo</h3><p>Para explicar, enseñar o presentar un proyecto con materiales que puedas seguir usando.</p></header>
-    <div class="offers">
-    <article class="offer">
-      <p class="offer-label">Presentaciones y propuestas</p>
-      <h4>Lleva tu idea a una reunión con un orden claro.</h4>
-      <p>Organizo lo que quieres contar, preparo la secuencia de diapositivas y diseño los apoyos visuales. Si vas a exponer, podemos incluir un guion ajustado al tiempo disponible.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Presentación editable y guion cuando haga parte del alcance.</p>
-        <p><strong>Ejemplo</strong> Una propuesta comercial, capacitación de equipo o exposición de proyecto.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Presentaciones y propuestas" aria-label="Consultar por Presentaciones y propuestas">Consultar por este servicio</a>
-    </article>
-    <article class="offer">
-      <p class="offer-label">Formatos editables y guías</p>
-      <h4>Deja listo el material que tu equipo usa todo el año.</h4>
-      <p>Puedo convertir un proceso en una plantilla o guía fácil de diligenciar y actualizar. El resultado puede llevar campos, ejemplos y una estructura compatible con tu manera de trabajar.</p>
-      <details>
-        <summary>Entrega y ejemplo</summary>
-        <p><strong>Qué recibes</strong> Formato editable en Word, Excel o PDF, según el uso acordado.</p>
-        <p><strong>Ejemplo</strong> Formatos de asistencia, listas de comprobación o guías para nuevos usuarios.</p>
-      </details>
-    <a class="offer-contact" href="#contacto" data-service="Formatos editables y guías" aria-label="Consultar por Formatos editables y guías">Consultar por este servicio</a>
-    </article></div>
-  </section>
-  <section class="service-callout" aria-labelledby="combinar">
-    <header><h3 id="combinar">Así se pueden combinar los servicios</h3><p>Tres ejemplos de cómo arrancar con un proyecto completo.</p></header>
-    <div class="project-combos">
-      <article><h4>Abre inscripciones</h4><p>Página con horarios y cupos, formulario, lista de inscritos y piezas para anunciar la apertura.</p><a href="#caso-atlas">Ver Academia Atlas</a></article>
-      <article><h4>Lanza una campaña</h4><p>Concepto visual, imagen de portada, adaptaciones para redes y una página con la información del lanzamiento.</p><a href="#caso-ladera">Ver Café Ladera 72</a></article>
-      <article><h4>Ordena un proceso interno</h4><p>Registro de solicitudes, responsables y estados desde un panel, con un informe PDF para el cierre de cada caso.</p><a href="#caso-nexo">Probar Mesa Nexo</a></article>
+  <section class="section" id="proyectos" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head reveal"><div><p class="eyebrow">Proyectos</p><h2 id="work-title">Pruébalos tú mismo.</h2></div><p>Explora tres demos con datos ficticios. Puedes registrar un cupo, descargar una pieza de campaña o resolver una solicitud.</p></div>
+      <div class="showcase reveal">
+        <article class="card"><figure class="art art-atlas" aria-hidden="true"><i class="court"></i><i class="ball"></i></figure><div class="card-body"><span class="tag">Inscripciones web</span><h3>Academia Atlas</h3><p>Registro de cupos por categoría con filtros y exportación a CSV.</p><a class="text-link" href="#demo-atlas" data-demo="atlas">Probar el registro</a></div></article>
+        <article class="card"><figure class="art art-ladera" aria-hidden="true"><i class="pack">LADERA<br>72</i></figure><div class="card-body"><span class="tag">Dirección visual</span><h3>Café Ladera 72</h3><p>Una misma campaña adaptada a portada web, publicación e historia.</p><a class="text-link" href="#demo-ladera" data-demo="ladera">Explorar la campaña</a></div></article>
+        <article class="card"><figure class="art art-nexo" aria-hidden="true"><div class="mini-panel">MESA NEXO<span></span><span></span><span></span></div></figure><div class="card-body"><span class="tag">Automatización interna</span><h3>Mesa Nexo</h3><p>Panel de soporte con búsqueda, estados e historial de solicitudes.</p><a class="text-link" href="#demo-nexo" data-demo="nexo">Abrir el panel</a></div></article>
+      </div>
+      <div class="case-grid reveal" aria-label="Otros proyectos">
+        <article class="case-study"><span class="tag">Desarrollo web</span><h3>Formulario de admisiones</h3><p>Recepción de solicitudes y organización de la información para revisión.</p></article>
+        <article class="case-study"><span class="tag">Automatización</span><h3>Calificador de pruebas</h3><p>Procesamiento de respuestas e informes PDF por área con puntos de refuerzo.</p></article>
+        <article class="case-study"><span class="tag">Software escolar</span><h3>Orientación escolar</h3><p>Gestión de remisiones, observaciones e historial con permisos por rol.</p></article>
+        <article class="case-study"><span class="tag">Desarrollo móvil</span><h3>FocusApp</h3><p>Agenda, tareas y recordatorios en una app con Expo y Supabase.</p></article>
+      </div>
     </div>
-    <a class="btn" href="#contacto">Preparar mi consulta</a>
   </section>
-</section>
-<section class="contact wrap" id="contacto"><div><p class="label">Contacto</p><h2>Cuéntame qué quieres hacer.</h2><p>Cuéntame cómo haces esa tarea hoy, qué resultado necesitas y para cuándo. Si tienes ejemplos, capturas o una idea de estilo, inclúyelos. Con eso puedo proponerte qué haríamos, qué recibirías y cuánto costaría.</p><ul class="contact-channels">
-<li>WhatsApp <a href="https://wa.me/573115911019">+57 311 591 1019</a></li>
-<li>Correo <a href="mailto:galvanalejandro32@outlook.com">galvanalejandro32@outlook.com</a></li>
-<li>GitHub <a href="https://github.com/Stiven-Galvan">Stiven-Galvan</a></li>
-</ul></div>
-<div class="brief"><h3>Prepara tu consulta</h3><textarea id="brief-text" aria-label="Consulta de proyecto" rows="3">Hola, Stiven. Tengo [negocio o proyecto] y necesito [página, automatización o piezas visuales]. Ahora lo manejo así: [situación actual]. Quiero lograr [resultado] para [fecha].</textarea><div class="contact-actions">
-<a class="btn" id="send-whatsapp" href="https://wa.me/573115911019">Enviar por WhatsApp</a>
-<a class="btn ghost" id="send-email" href="mailto:galvanalejandro32@outlook.com?subject=Consulta%20de%20proyecto">Abrir correo</a>
-<button class="btn ghost" id="copy-brief" type="button">Copiar consulta</button>
-</div><p class="status" id="copy-status" role="status"></p></div>
-</section>
+  <section class="section" id="contacto" aria-labelledby="contact-title">
+    <div class="wrap contact-grid reveal">
+      <div><p class="eyebrow">Contacto</p><h2 id="contact-title">Hablemos de tu proyecto.</h2><p class="contact-copy">Cuéntame qué quieres resolver y para cuándo lo necesitas. Si ya tienes una referencia o una forma de trabajo, inclúyela en tu mensaje.</p></div>
+      <div class="contact-form">
+        <label for="message">Tu consulta</label>
+        <textarea id="message" rows="5"></textarea>
+        <div class="actions"><a class="button" id="whatsapp" href="https://wa.me/573115911019">Abrir WhatsApp</a><a class="button alt" id="email" href="mailto:galvanalejandro32@outlook.com">Abrir correo</a></div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap footer-inner"><span>Stiven Galván · Zipaquirá, Colombia</span><a href="#inicio">Volver arriba</a></div></footer>
-<script src="./portafolio.js"></script>
+<footer class="footer"><div class="wrap"><p>Stiven Galván · Zipaquirá, Colombia</p><a class="text-link" href="https://github.com/Stiven-Galvan">GitHub</a><a class="text-link" href="#contacto">Hablemos de tu idea</a><a href="#inicio">Volver arriba</a></div></footer>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<dialog id="demo-dialog" aria-labelledby="demo-title">
+  <div class="dialog-nav"><h3 id="demo-title">Demostración</h3><form method="dialog"><button class="dialog-close">Cerrar</button></form></div>
+  <section class="demo-panel" id="demo-atlas" aria-label="Registro de cupos">
+    <p>Usa un nombre ficticio para reservar un cupo.</p>
+    <form id="atlas-form" class="demo-form"><label>Nombre de ejemplo<input name="person" maxlength="48" autocomplete="off" required></label><label>Categoría<select name="group"></select></label><button class="button" type="submit">Agregar a la lista</button></form>
+    <label>Filtrar por categoría<select id="atlas-filter"></select></label>
+    <ul id="atlas-list"></ul>
+    <div class="actions"><button class="button alt" type="button" id="atlas-export">Descargar CSV</button><button class="button alt" type="button" id="atlas-reset">Restaurar registros</button></div>
+    <p class="status" id="atlas-status" role="status"></p>
+  </section>
+  <section class="demo-panel" id="demo-ladera" aria-label="Piezas de campaña" hidden>
+    <label>Formato<select id="campaign-format"><option value="web">Portada web · 1440 × 900</option><option value="feed">Publicación · 1080 × 1080</option><option value="story">Historia · 864 × 1536</option></select></label>
+    <canvas class="campaign" id="campaign" role="img" aria-label="Campaña Café Ladera 72. El origen se siente."></canvas>
+    <div><button class="button" type="button" id="campaign-download">Descargar pieza PNG</button></div>
+  </section>
+  <section class="demo-panel" id="demo-nexo" aria-label="Mesa de solicitudes" hidden>
+    <p id="nexo-totals"></p>
+    <label>Buscar por código, asunto o sede<input type="search" id="nexo-query"></label>
+    <label>Filtrar por estado<select id="nexo-filter"><option value="">Todos</option><option value="0">Recibida</option><option value="1">En curso</option><option value="2">Resuelta</option></select></label>
+    <label>Solicitud<select id="nexo-case"></select></label>
+    <p id="nexo-meta"></p>
+    <ol id="nexo-history" aria-label="Historial del caso"></ol>
+    <div class="actions"><button class="button" type="button" id="nexo-next">Avanzar solicitud</button><button class="button alt" type="button" id="nexo-reset">Restaurar casos</button></div>
+    <p class="status" id="nexo-status" role="status"></p>
+  </section>
+</dialog>
+<noscript><p class="wrap">Activa JavaScript para ver la escena 3D y probar las demos. Puedes contactarme por WhatsApp o correo.</p></noscript>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const mobile = matchMedia('(max-width: 630px)');
+
+// Contact messages are composed locally and only opened when the visitor chooses a channel.
+const message = byId('message');
+const defaultMessage = 'Hola, Stiven. Quiero hablarte de un proyecto.';
+let serviceLine = '';
+message.value = defaultMessage;
+function updateContact() {
+  const encoded = encodeURIComponent(message.value.trim());
+  byId('whatsapp').href = 'https://wa.me/573115911019' + (encoded ? '?text=' + encoded : '');
+  byId('email').href = 'mailto:galvanalejandro32@outlook.com?subject=Consulta%20de%20proyecto&body=' + encoded;
+}
+message.addEventListener('input', updateContact);
+updateContact();
+document.querySelectorAll('[data-service]').forEach(link => {
+  link.addEventListener('click', () => {
+    const current = message.value.startsWith(serviceLine) ? message.value.slice(serviceLine.length) : message.value;
+    serviceLine = 'Hola, Stiven. Me interesa este servicio: ' + link.dataset.service + '.\n';
+    const details = current === defaultMessage ? '' : current.trim();
+    message.value = serviceLine + details;
+    updateContact();
+  });
+});
+
+// Dialogs keep the demonstrations on the same page and return focus to their trigger.
+const dialog = byId('demo-dialog');
+const demoTitles = {atlas:'Academia Atlas', ladera:'Café Ladera 72', nexo:'Mesa Nexo'};
+let demoTrigger;
+document.querySelectorAll('[data-demo]').forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    demoTrigger = link;
+    const key = link.dataset.demo;
+    byId('demo-title').textContent = demoTitles[key];
+    Object.keys(demoTitles).forEach(name => { byId('demo-' + name).hidden = name !== key; });
+    dialog.showModal();
+    if (key === 'ladera') drawCampaign();
+  });
+});
+dialog.addEventListener('close', () => demoTrigger?.focus({preventScroll:true}));
+
+function downloadFile(blob, name) {
+  if (!blob) return;
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 3000);
+}
+
+const groups = [
+  ['infantil','Infantil · martes 4:00 p. m.',4],
+  ['juvenil','Juvenil · jueves 5:00 p. m.',5],
+  ['adultos','Adultos · sábado 8:00 a. m.',3]
+];
+const initialRoster = [['Andrea M.','infantil'],['Mateo R.','juvenil'],['Isabel C.','juvenil'],['Samuel T.','adultos']];
+let roster = initialRoster.slice();
+const atlasForm = byId('atlas-form');
+const atlasCategory = atlasForm.elements.group;
+const atlasFilter = byId('atlas-filter');
+atlasFilter.add(new Option('Todas las categorías',''));
+groups.forEach(([id,label]) => atlasFilter.add(new Option(label,id)));
+const groupLabel = id => groups.find(group => group[0] === id)[1];
+const visibleRoster = () => roster.filter(([,id]) => !atlasFilter.value || id === atlasFilter.value);
+function renderAtlas() {
+  const previous = atlasCategory.value;
+  atlasCategory.replaceChildren();
+  groups.forEach(([id,label,capacity]) => {
+    const free = capacity - roster.filter(([,group]) => group === id).length;
+    const option = new Option(label + ' · ' + free + ' libres',id);
+    option.disabled = !free;
+    atlasCategory.add(option);
+  });
+  const openGroups = Array.from(atlasCategory.options).filter(option => !option.disabled);
+  atlasCategory.value = openGroups.find(option => option.value === previous)?.value ?? openGroups[0]?.value ?? '';
+  atlasForm.querySelector('button').disabled = !atlasCategory.value;
+  const rows = visibleRoster();
+  const entries = rows.map(([name,id]) => name + ' — ' + groupLabel(id));
+  byId('atlas-list').replaceChildren(...(entries.length ? entries : ['Sin registros en esta categoría.']).map(listItem));
+  byId('atlas-export').disabled = !rows.length;
+}
+function listItem(text) {
+  const item = document.createElement('li');
+  item.textContent = text;
+  return item;
+}
+atlasFilter.addEventListener('change',renderAtlas);
+atlasForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const person = atlasForm.elements.person.value.trim();
+  const id = atlasCategory.value;
+  if (!person || !id) {
+    byId('atlas-status').textContent = 'Escribe un nombre ficticio y elige una categoría con cupos.';
+    return;
+  }
+  roster.push([person,id]);
+  atlasFilter.value = '';
+  atlasForm.elements.person.value = '';
+  renderAtlas();
+  byId('atlas-status').textContent = 'Inscripción registrada.';
+});
+byId('atlas-reset').addEventListener('click', () => {
+  roster = initialRoster.slice();
+  atlasFilter.value = '';
+  atlasForm.reset();
+  renderAtlas();
+  byId('atlas-status').textContent = 'Registro de prueba restaurado.';
+});
+function csvCell(text) {
+  // Prefix formula-like values so that spreadsheet programs treat them as text.
+  const safe = /^[\s]*[=+@-]/.test(text) ? "'" + text : text;
+  return '"' + safe.replaceAll('"','""') + '"';
+}
+byId('atlas-export').addEventListener('click', () => {
+  const rows = [['Nombre ficticio','Categoría'],...visibleRoster().map(([name,id]) => [name,groupLabel(id)])];
+  const csv = rows.map(row => row.map(csvCell).join(';')).join('\r\n');
+  downloadFile(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}),'Academia_Atlas.csv');
+});
+renderAtlas();
+
+const cases = [
+  ['NX-104','Proyector sin señal','Sede Norte',0],['NX-105','Acceso al inventario','Sede Centro',1],
+  ['NX-106','Ajuste de horario','Sede Norte',2],['NX-107','Actualizar directorio','Sede Sur',0],
+  ['NX-108','Equipo sin conexión','Sede Centro',1]
+];
+const states = ['Recibida','En curso','Resuelta'];
+const nexoQuery = byId('nexo-query');
+const nexoFilter = byId('nexo-filter');
+const nexoCase = byId('nexo-case');
+let tickets = [];
+function renderCase() {
+  const ticket = tickets.find(item => item.id === nexoCase.value);
+  byId('nexo-meta').textContent = ticket ? ticket.site + ' · ' + states[ticket.state] : 'Cambia el filtro para ver otros casos.';
+  byId('nexo-history').replaceChildren(...(ticket ? states.slice(0,ticket.state+1).map(listItem) : []));
+  byId('nexo-next').disabled = !ticket || ticket.state === 2;
+  byId('nexo-next').textContent = ticket ? ['Iniciar atención','Marcar resuelta','Caso cerrado'][ticket.state] : 'Avanzar solicitud';
+}
+function renderNexo() {
+  const query = nexoQuery.value.trim().toLocaleLowerCase('es');
+  const previous = nexoCase.value;
+  const matches = tickets.filter(({id,title,site,state}) =>
+    (nexoFilter.value === '' || Number(nexoFilter.value) === state) &&
+    [id,title,site].join(' ').toLocaleLowerCase('es').includes(query));
+  nexoCase.replaceChildren(...matches.map(({id,title}) => new Option(id + ' · ' + title,id)));
+  if (!matches.length) nexoCase.add(new Option('Sin coincidencias',''));
+  if (matches.some(item => item.id === previous)) nexoCase.value = previous;
+  byId('nexo-totals').textContent = states.map((label,index) => label + ': ' + tickets.filter(item => item.state === index).length).join(' · ');
+  renderCase();
+}
+function resetNexo() {
+  tickets = cases.map(([id,title,site,state]) => ({id,title,site,state}));
+  nexoQuery.value = '';
+  nexoFilter.value = '';
+  renderNexo();
+}
+nexoQuery.addEventListener('input',renderNexo);
+nexoFilter.addEventListener('change',renderNexo);
+nexoCase.addEventListener('change',renderCase);
+byId('nexo-reset').addEventListener('click', () => {
+  resetNexo();
+  byId('nexo-status').textContent = 'Casos de prueba restaurados.';
+});
+byId('nexo-next').addEventListener('click', () => {
+  const ticket = tickets.find(item => item.id === nexoCase.value);
+  if (!ticket || ticket.state === 2) return;
+  ticket.state += 1;
+  byId('nexo-status').textContent = ticket.id + ' · ' + states[ticket.state];
+  renderNexo();
+});
+resetNexo();
+
+// Every campaign format is drawn into its own native pixel dimensions for PNG export.
+const formats = {web:[1440,900],feed:[1080,1080],story:[864,1536]};
+const campaign = byId('campaign');
+const formatSelect = byId('campaign-format');
+function drawCampaign() {
+  const format = formatSelect.value;
+  const [w,h] = formats[format];
+  campaign.width = w;
+  campaign.height = h;
+  campaign.style.aspectRatio = w + '/' + h;
+  const ctx = campaign.getContext('2d');
+  const base = ctx.createRadialGradient(w*.66,h*.41,0,w*.5,h*.5,w*.82);
+  base.addColorStop(0,'#7d7850'); base.addColorStop(.53,'#34523b'); base.addColorStop(1,'#121e18');
+  ctx.fillStyle = base; ctx.fillRect(0,0,w,h);
+  ctx.strokeStyle = '#dbd3a622';
+  for (let i=0;i<14;i+=1) {
+    ctx.beginPath(); ctx.ellipse(w*.56,h*.66,w*(.20+i*.039),h*(.09+i*.025),-.29,0,Math.PI*2); ctx.stroke();
+  }
+  const layout = format === 'web' ? [w*.72,h*.54,w*.24,h*.52,h*.46] :
+    format === 'feed' ? [w*.60,h*.43,w*.35,h*.52,h*.82] : [w*.58,h*.67,w*.45,h*.45,h*.23];
+  const [px,py,pw,ph,ty] = layout;
+  ctx.save(); ctx.translate(px,py); ctx.rotate(-.13);
+  const paper = ctx.createLinearGradient(-pw/2,0,pw/2,0);
+  paper.addColorStop(0,'#9d8250'); paper.addColorStop(.28,'#e8d39a'); paper.addColorStop(1,'#b49964');
+  ctx.shadowColor='#0b150fc9'; ctx.shadowBlur=w*.05; ctx.shadowOffsetY=w*.035;
+  ctx.fillStyle=paper; ctx.fillRect(-pw/2,-ph/2,pw,ph);
+  ctx.shadowColor='transparent'; ctx.fillStyle='#254132';
+  ctx.fillRect(-pw*.40,-ph*.10,pw*.80,ph*.38);
+  ctx.textAlign='center'; ctx.fillStyle='#f6edcb'; ctx.font='700 '+Math.floor(pw*.16)+'px Georgia';
+  ctx.fillText('LADERA 72',0,ph*.12);
+  ctx.restore();
+  ctx.fillStyle='#fff5d3'; ctx.font='700 '+Math.floor(w*(format==='web'?.068:.10))+'px Georgia';
+  ctx.fillText('El origen',w*.08,ty); ctx.fillText('se siente.',w*.08,ty+w*.081);
+  ctx.font='600 '+Math.floor(w*.025)+'px system-ui'; ctx.fillText('CAFÉ LADERA 72',w*.08,h*.09);
+}
+formatSelect.addEventListener('change',drawCampaign);
+byId('campaign-download').addEventListener('click', () => {
+  campaign.toBlob(blob => downloadFile(blob,'Ladera_72_'+formatSelect.value+'.png'),'image/png');
+});
+
+// Entrance motion is added only when supported; content is readable before JavaScript runs.
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('seen');
+      observer.unobserve(entry.target);
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+}
+const cursor = byId('cursor');
+window.addEventListener('pointermove', event => {
+  if (event.pointerType !== 'mouse') return;
+  cursor.style.left = event.clientX + 'px';
+  cursor.style.top = event.clientY + 'px';
+  cursor.classList.add('tracking');
+  cursor.classList.toggle('active',Boolean(event.target instanceof Element && event.target.closest('a,button,summary,input,select,textarea')));
+},{passive:true});
+document.documentElement.addEventListener('pointerleave', () => cursor.classList.remove('tracking'));
+</script>
+<script type="module">
+const scenery = document.getElementById('scenery');
+const loader = document.getElementById('loader');
+const progress = document.getElementById('load-progress');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const compact = matchMedia('(max-width: 760px), (pointer: coarse)');
+const hero = document.querySelector('.hero');
+const THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.module.min.js';
+
+// The CSS sculpture remains visible until the first WebGL frame succeeds.
+if (!motion.matches) {
+  loader.hidden = false;
+  progress.value = 10;
+  let timeoutId;
+  const deadline = new Promise((_, reject) => {
+    timeoutId = setTimeout(() => reject(new Error('La escena 3D excedió el tiempo de carga.')), 7000);
+  });
+  try {
+    const THREE = await Promise.race([import(THREE_URL), deadline]);
+    progress.value = 43;
+    if (!motion.matches) createScene(THREE);
+    progress.value = 100;
+  } catch (error) {
+    console.info('Portafolio en modo estático.', error.message);
+  } finally {
+    clearTimeout(timeoutId);
+    loader.hidden = true;
+  }
+}
+
+function createScene(T) {
+  const small = compact.matches;
+  const renderer = new T.WebGLRenderer({antialias:!small,alpha:false,powerPreference:'high-performance'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,small?1:1.35));
+  renderer.outputColorSpace = T.SRGBColorSpace;
+  renderer.toneMapping = T.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.06;
+  renderer.shadowMap.enabled = !small;
+  renderer.shadowMap.type = T.PCFSoftShadowMap;
+  renderer.domElement.setAttribute('aria-hidden','true');
+
+  const scene = new T.Scene();
+  scene.background = new T.Color(0x10130d);
+  scene.fog = new T.FogExp2(0x10130d,.046);
+  const camera = new T.PerspectiveCamera(39,1,.1,45);
+  camera.position.set(0,0,9.4);
+
+  // Equirectangular studio lighting painted in Canvas 2D: no downloaded textures.
+  const envCanvas = document.createElement('canvas');
+  envCanvas.width = 512; envCanvas.height = 256;
+  const env = envCanvas.getContext('2d');
+  env.fillStyle = '#30372c'; env.fillRect(0,0,512,256);
+  const softboxes = [
+    [83,65,85,'#fffadd'],[294,76,79,'#e8ffe4'],[400,114,76,'#bdff39'],
+    [522,98,69,'#f4ffd1'],[250,220,55,'#68813f']
+  ];
+  softboxes.forEach(([x,y,r,color]) => {
+    for (const offset of [-512,0,512]) {
+      const gradient = env.createRadialGradient(x+offset,y,0,x+offset,y,r);
+      gradient.addColorStop(0,color); gradient.addColorStop(.28,color); gradient.addColorStop(1,color+'00');
+      env.fillStyle = gradient; env.fillRect(0,0,512,256);
+    }
+  });
+  const environment = new T.CanvasTexture(envCanvas);
+  environment.mapping = T.EquirectangularReflectionMapping;
+  environment.colorSpace = T.SRGBColorSpace;
+  const pmrem = new T.PMREMGenerator(renderer);
+  const lightingMap = pmrem.fromEquirectangular(environment);
+  scene.environment = lightingMap.texture;
+  environment.dispose();
+  pmrem.dispose();
+
+  const sculpture = new T.Group();
+  scene.add(sculpture);
+  const titanium = new T.MeshPhysicalMaterial({
+    color:0x8c9780,metalness:.93,roughness:.27,clearcoat:1,clearcoatRoughness:.16,envMapIntensity:1.58
+  });
+  const inlay = new T.MeshPhysicalMaterial({
+    color:0xc6fc46,emissive:0x8cba20,emissiveIntensity:.19,metalness:.38,roughness:.26,clearcoat:.85
+  });
+  const core = new T.Mesh(new T.TorusKnotGeometry(1.22,.26,small?104:200,small?12:20,2,3),titanium);
+  core.rotation.set(.3,.02,-.57);
+  core.castShadow = true;
+  sculpture.add(core);
+
+  const orbitGeo = new T.TorusGeometry(1.96,small?.018:.023,7,small?52:112);
+  const orbit = new T.Mesh(orbitGeo,inlay);
+  orbit.rotation.set(.95,.31,.46);
+  sculpture.add(orbit);
+  if (!small) {
+    const ring = new T.Mesh(orbitGeo,titanium);
+    ring.scale.setScalar(1.13);
+    ring.rotation.set(.68,-.85,-.64);
+    sculpture.add(ring);
+  }
+
+  const light = new T.DirectionalLight(0xf4ffe2,3.4);
+  light.position.set(-3,6,4);
+  if (!small) {
+    light.castShadow = true;
+    light.shadow.mapSize.set(1024,1024);
+    light.shadow.camera.left = -6;
+    light.shadow.camera.right = 6;
+    light.shadow.camera.top = 6;
+    light.shadow.camera.bottom = -6;
+    light.shadow.normalBias = .04;
+    light.shadow.radius = 3;
+  }
+  scene.add(light,new T.HemisphereLight(0xe9f3d6,0x20291a,1.25),new T.AmbientLight(0xc0d299,.22));
+  const accent = new T.PointLight(0xb8ff3d,54,14,2);
+  accent.position.set(4.4,1.25,2.5);
+  scene.add(accent);
+  const rim = new T.PointLight(0xe7f3ff,32,12,2);
+  rim.position.set(-1.4,2.3,-2.5);
+  scene.add(rim);
+
+  // Procedural radial glow behind the metal and a shadow-catching plane below it.
+  const glowCanvas = document.createElement('canvas');
+  glowCanvas.width = glowCanvas.height = 128;
+  const glowContext = glowCanvas.getContext('2d');
+  const gradient = glowContext.createRadialGradient(64,64,0,64,64,64);
+  gradient.addColorStop(0,'#93bb37b0');
+  gradient.addColorStop(.3,'#799a2390');
+  gradient.addColorStop(.68,'#617d1327');
+  gradient.addColorStop(1,'#4f650a00');
+  glowContext.fillStyle = gradient;
+  glowContext.fillRect(0,0,128,128);
+  const glowTexture = new T.CanvasTexture(glowCanvas);
+  glowTexture.colorSpace = T.SRGBColorSpace;
+  const glow = new T.Sprite(new T.SpriteMaterial({map:glowTexture,transparent:true,depthWrite:false,opacity:.76}));
+  glow.scale.set(10.5,9.5,1);
+  scene.add(glow);
+  if (!small) {
+    const floor = new T.Mesh(new T.PlaneGeometry(80,80),new T.ShadowMaterial({opacity:.28}));
+    floor.position.y = -2.85;
+    floor.rotation.x = -Math.PI/2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+  }
+
+  const pointCount = small ? 44 : 150;
+  const coordinates = new Float32Array(pointCount*3);
+  let seed = 9341;
+  function random() {
+    seed = (Math.imul(seed,1664525)+1013904223)>>>0;
+    return seed / 4294967296;
+  }
+  for (let i=0;i<pointCount;i+=1) {
+    coordinates[i*3] = (random()-.5)*18;
+    coordinates[i*3+1] = (random()-.5)*13;
+    coordinates[i*3+2] = random()*8-7;
+  }
+  const particleGeometry = new T.BufferGeometry();
+  particleGeometry.setAttribute('position',new T.BufferAttribute(coordinates,3));
+  const particles = new T.Points(particleGeometry,new T.PointsMaterial({
+    color:0xdaeeab,size:small?.029:.036,transparent:true,opacity:.44,depthWrite:false
+  }));
+  scene.add(particles);
+
+  // Desktop post-processing uses one render target and four neighbouring samples.
+  const target = small ? null : new T.WebGLRenderTarget(1,1);
+  const post = new T.Scene();
+  const postCamera = new T.Camera();
+  const texel = new T.Vector2();
+  if (target) {
+    const material = new T.ShaderMaterial({
+      uniforms:{frame:{value:target.texture},texel:{value:texel}},
+      vertexShader:'varying vec2 uvFrame; void main(){uvFrame=uv;gl_Position=vec4(position.xy,0.0,1.0);}',
+      fragmentShader:`
+        uniform sampler2D frame;
+        uniform vec2 texel;
+        varying vec2 uvFrame;
+        vec3 bright(vec2 p) { return max(texture2D(frame,p).rgb - vec3(.56),0.0); }
+        void main() {
+          vec2 edge = (uvFrame-.5)*vec2(1.0,.86);
+          vec2 offset = texel*4.5;
+          vec3 bloom = bright(uvFrame+vec2(offset.x,0.0)) + bright(uvFrame-vec2(offset.x,0.0))
+                     + bright(uvFrame+vec2(0.0,offset.y)) + bright(uvFrame-vec2(0.0,offset.y));
+          vec3 color = (texture2D(frame,uvFrame).rgb + bloom*.085) * (1.0-dot(edge,edge)*.41);
+          gl_FragColor=vec4(color,1.0);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+        }`
+    });
+    post.add(new T.Mesh(new T.PlaneGeometry(2,2),material));
+  }
+
+  const pointer = new T.Vector2();
+  const pointerScreen = new T.Vector2(2,2);
+  const raycaster = new T.Raycaster();
+  const drawSize = new T.Vector2();
+  const scaleTarget = new T.Vector3();
+  const lerp = T.MathUtils.lerp;
+  let width, height, scrollMax, heroHeight, scrollTarget, progress = 0, previousTime = 0;
+  let focused = false, pointerAllowed = false, pointerDirty = false, frameId = 0, lost = false;
+  let live = false;
+  function resize() {
+    width = scenery.clientWidth;
+    height = scenery.clientHeight;
+    camera.aspect = width/height;
+    camera.updateProjectionMatrix();
+    renderer.setSize(width,height,false);
+    if (target) {
+      renderer.getDrawingBufferSize(drawSize);
+      target.setSize(drawSize.x,drawSize.y);
+      texel.set(1/drawSize.x,1/drawSize.y);
+    }
+    heroHeight = hero.offsetHeight;
+    scrollMax = Math.max(document.documentElement.scrollHeight-innerHeight,1);
+    onScroll();
+  }
+  function onScroll() {
+    scrollTarget = Math.min(scrollY/scrollMax,1);
+    if (scrollY > heroHeight) { pointerAllowed = false; focused = false; }
+  }
+  function onPointer(event) {
+    if (event.pointerType !== 'mouse' || small) return;
+    pointerAllowed = scrollY <= heroHeight && !event.target.closest?.('a,button,input,dialog');
+    pointerScreen.set(event.clientX/width*2-1,1-event.clientY/height*2);
+    pointerDirty = true;
+  }
+  function paint(now) {
+    frameId = 0;
+    if (lost || motion.matches || document.hidden) return;
+    const delta = previousTime ? Math.min((now-previousTime)/1000,.05) : 1/60;
+    previousTime = now;
+    const time = now*.001;
+    const easing = 1-Math.exp(-delta*5);
+    progress = lerp(progress,scrollTarget,easing);
+    pointer.x = lerp(pointer.x,pointerAllowed?pointerScreen.x:0,easing);
+    pointer.y = lerp(pointer.y,pointerAllowed?pointerScreen.y:0,easing);
+
+    const portrait = width <= 630;
+    const objectSize = portrait ? .73 : Math.min(1.24,camera.aspect*.76);
+    const heroX = portrait ? 0 : Math.min(3.1,camera.aspect*1.51);
+    const heroY = portrait ? height > 760 ? 1.85 : 1.52 : -.18;
+    sculpture.position.set(lerp(heroX,-heroX*.72,progress),heroY + Math.sin(time*.85)*.11 - progress*.32,0);
+    const scale = objectSize*(1+(focused?.045:0));
+    sculpture.scale.lerp(scaleTarget.setScalar(scale),easing);
+    sculpture.rotation.set(-.18 + time*.115 + progress*1.2 + pointer.y*.19,
+      time*.31 + progress*2.25 + pointer.x*.21, -.18 + Math.sin(time*.5)*.11 + progress*.48);
+    glow.position.set(sculpture.position.x,sculpture.position.y,-2.6);
+    particles.rotation.y = time*.027 + progress*.34;
+    camera.position.set(-progress*1.35 + pointer.x*.32,progress*.65 + pointer.y*.24,9.4-progress*2.1);
+    camera.lookAt(0,0,0);
+
+    if (pointerDirty) {
+      camera.updateMatrixWorld();
+      sculpture.updateMatrixWorld(true);
+      raycaster.setFromCamera(pointerScreen,camera);
+      focused = pointerAllowed && raycaster.intersectObject(core,false).length > 0;
+      pointerDirty = false;
+    }
+
+    if (target) {
+      renderer.setRenderTarget(target);
+      renderer.render(scene,camera);
+      renderer.setRenderTarget(null);
+      renderer.render(post,postCamera);
+    } else {
+      renderer.render(scene,camera);
+    }
+    if (!live) {
+      scenery.classList.add('has-3d');
+      live = true;
+    }
+    frameId = requestAnimationFrame(paint);
+  }
+  function syncAnimation() {
+    if (motion.matches || document.hidden || lost) {
+      cancelAnimationFrame(frameId);
+      frameId = 0;
+      previousTime = 0;
+      if (motion.matches || lost) scenery.classList.remove('has-3d');
+      return;
+    }
+    live = false;
+    if (!frameId) frameId = requestAnimationFrame(paint);
+  }
+
+  progress = 0;
+  scenery.append(renderer.domElement);
+  resize();
+  // Render once before handing control to the animation loop or hiding the fallback.
+  paint(performance.now());
+  window.addEventListener('resize',resize,{passive:true});
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('pointermove',onPointer,{passive:true});
+  window.addEventListener('pointerout',event => {
+    if (!event.relatedTarget) { pointerAllowed = false; focused = false; }
+  });
+  motion.addEventListener('change',syncAnimation);
+  document.addEventListener('visibilitychange',syncAnimation);
+  renderer.domElement.addEventListener('webglcontextlost',event => {
+    event.preventDefault();
+    lost = true;
+    syncAnimation();
+  });
+  renderer.domElement.addEventListener('webglcontextrestored',() => {
+    lost = false;
+    syncAnimation();
+  });
+}
+</script>
 </body>
 </html>
