@@ -66,15 +66,13 @@ h1 span { display:block; color:var(--lime); }
 .button.alt:hover { color:var(--lime); border-color:var(--lime); }
 .loader { position:absolute; top:24px; right:clamp(22px,4vw,52px); width:160px; padding:10px 12px; background:#10110fed; border:1px solid var(--line); color:var(--muted); font-size:.76rem; }
 .loader progress { width:100%; height:6px; accent-color:var(--lime); display:block; margin-top:8px; }
-.band,.section,.footer { position:relative; z-index:1; }
-.band { border-block:1px solid var(--line); background:#171c12; }
-.band .wrap { display:flex; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; padding-block:14px; color:var(--lime); font:600 .88rem/1.4 var(--display); }
+.section,.footer { position:relative; z-index:1; }
 .section { padding-block:clamp(64px,9vw,144px); background:#10110fed; border-bottom:1px solid var(--line); }
 .section:nth-of-type(even) { background:#131711ed; }
 .section-head { display:grid; grid-template-columns:1.15fr .65fr; align-items:end; gap:24px; margin-bottom:38px; }
 h2 { font-size:clamp(2.75rem,6.2vw,6.6rem); margin-top:12px; }
 h3 { font-size:clamp(1.65rem,2.9vw,3rem); }
-.section-head>p,.about-copy,.card p,.case-study p,.contact-copy,.demo-panel>p { color:var(--muted); max-width:58ch; }
+.section-head>p,.about-copy,.card p,.contact-copy,.demo-panel>p { color:var(--muted); max-width:58ch; }
 .about-grid { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(25px,6vw,100px); }
 .about-copy { font-size:clamp(1rem,1.65vw,1.23rem); }
 .about-copy p+p { margin-top:16px; }
@@ -106,9 +104,6 @@ h3 { font-size:clamp(1.65rem,2.9vw,3rem); }
 .mini-panel { width:75%; padding:13px; rotate:-8deg; background:#16251a; border:1px solid #6f936b; color:#d7f5b6; font:600 .76rem var(--display); box-shadow:12px 15px 30px #0a120b; }
 .mini-panel span { display:block; margin:8px 0; height:3px; width:65%; background:#587252; }
 .mini-panel span:nth-child(2) { width:84%; background:#a5cb7c; }
-.case-grid { margin-top:28px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
-.case-study { border:1px solid var(--line); padding:18px; }
-.case-study h3 { font-size:1.48rem; margin:7px 0 8px; }
 .contact-grid { display:grid; grid-template-columns:1fr .9fr; gap:clamp(25px,6vw,100px); }
 .contact-copy { margin-top:17px; }
 .contact-form,.demo-panel { padding:clamp(16px,3vw,34px); background:var(--panel); border:1px solid var(--line); }
@@ -153,7 +148,7 @@ dialog::backdrop { background:#050703d9; }
   .fallback { left:50%; top:29%; width:min(87vw,370px); }
   .hero-frame { padding-block:275px 42px; }
   h1 { font-size:clamp(3.05rem,12.5vw,5.5rem); margin-block:12px 14px; }
-  .section-head,.about-grid,.showcase,.contact-grid,.case-grid { grid-template-columns:1fr; }
+  .section-head,.about-grid,.showcase,.contact-grid { grid-template-columns:1fr; }
   .section-head { gap:14px; }
   .art { min-height:170px; max-height:240px; }
   .loader { top:12px; width:140px; }
@@ -176,6 +171,69 @@ dialog::backdrop { background:#050703d9; }
   *,*::before,*::after { animation:none!important; transition:none!important; }
   .button:hover,.card:hover { translate:none; }
 }
+/* Art direction and project layouts */
+:root { --bg:#10120e; --panel:#151913; --text:#f6f4e9; --muted:#c0c4b8; --line:#3a4333; --lime:#d8ff59; }
+.site-head { background:#10120ef2; }
+.monogram { border-radius:50%; }
+.nav-links .nav-contact { border-radius:99px; padding-inline:16px; }
+.hero { min-height:min(820px,calc(100svh - 70px)); }
+.hero::before { background:linear-gradient(90deg,#10120f 0%,#10120ff0 18%,#10120f80 42%,transparent 66%); }
+.scenery { background:radial-gradient(ellipse at 74% 44%,#2c3519 0%,#1b2314 28%,#10120f 65%); }
+.scenery:not(.has-3d) #studio-render { visibility:visible; }
+.scenery.has-3d #studio-render,.scenery.has-still .fallback,#studio-render[hidden] { display:none; }
+.hero h1 { font-size:clamp(3.4rem,7.25vw,8.6rem); line-height:.92; letter-spacing:-.087em; }
+.hero h1 span { color:var(--lime); }
+.hero-copy { max-width:45ch; }
+.hero-frame { padding-block:110px 88px; }
+.button { border-radius:99px; padding-inline:19px; }
+.section { background:#10120ef5; }
+.section:nth-of-type(even) { background:#151912f5; }
+.work .section-head { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:18px; }
+.feature-grid { display:grid; grid-template-columns:1.18fr .82fr; gap:14px; }
+.feature { min-width:0; background:var(--panel); border:1px solid var(--line); }
+.feature-body { display:grid; justify-items:start; gap:12px; padding:clamp(18px,2.5vw,32px); }
+.feature-body p:not(.tag),.demo-heading p { color:var(--muted); }
+.feature-compact { border-left:2px solid #728746; }
+.feature h3 { letter-spacing:-.055em; }
+.feature-compact h3 { font-size:clamp(1.5rem,2.7vw,2.35rem); }
+.case-visual { display:grid; place-items:center; min-height:260px; padding:clamp(20px,4vw,48px) 15px; overflow:hidden; }
+.orientation { background:radial-gradient(ellipse at 72% 14%,#6c8344,transparent 64%),linear-gradient(110deg,#172416,#34482b); }
+.assessment { background:radial-gradient(ellipse at 27% 13%,#888255,transparent 64%),linear-gradient(110deg,#46452f,#242613); }
+.product-window { width:min(90%,470px); border-radius:10px; padding:clamp(9px,1.7vw,21px); background:#182017; color:#f0f5e5; border:1px solid #a9be91; box-shadow:0 24px 50px #080d0a85; font-size:clamp(.75rem,1.1vw,.95rem); }
+.product-top,.product-entry { display:flex; justify-content:space-between; gap:7px; padding:8px 0; }
+.product-top { font-weight:800; border-bottom:1px solid #64745a; }
+.product-top span:last-child { font-weight:500; }
+.product-flow { display:flex; gap:4px; margin-block:13px; flex-wrap:wrap; }
+.product-flow>* { padding:3px 7px; background:#303c29; border-radius:3px; }
+.product-flow strong { background:var(--lime); color:#17220e; }
+.product-entry { border-top:1px solid #465440; }
+.report { background:#efedda;color:#242d20;border-color:#fff8d4; }
+.report .product-top { border-color:#b9b99f; }
+.report-result { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 9px; margin-block:5px 9px; }
+.report-result b { font:700 clamp(2rem,4vw,4rem)/1 var(--display); letter-spacing:-.09em; }
+.report-area { margin-block:7px; display:grid; grid-template-columns:6.2em 1fr; align-items:center; gap:9px; }
+.report-area i { height:7px; border-radius:8px; background:linear-gradient(90deg,#3e602a var(--score),#cfcfb5 var(--score)); }
+.demo-heading { margin:clamp(48px,7vw,92px) 0 19px; display:flex; align-items:end; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; }
+.showcase { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.card { border-radius:8px; }
+.card h3 { font-size:clamp(1.52rem,2.6vw,2.5rem); }
+.card .art { border-radius:4px; }
+.brief-topics { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:18px; }
+.brief-topics button { color:var(--text); padding:5px 10px; border-radius:99px; border:1px solid #65725a; background:transparent; font-size:.83rem; }
+.brief-topics button:hover,.brief-topics button[aria-pressed="true"] { color:var(--bg); background:var(--lime); border-color:var(--lime); }
+@media(max-width:900px) {
+  .hero-frame { padding-block:76px 65px; }
+  .case-visual { min-height:216px; }
+}
+@media(max-width:630px) {
+  .hero { min-height:min(820px,max(660px,calc(100svh - 59px))); }
+  .hero::before { background:linear-gradient(180deg,transparent 24%,#10120f28 47%,#10120fc9 66%,#10120f 96%); }
+  .hero-frame { padding-block:calc(clamp(210px,67vw,285px) + 23px) 44px; }
+  .hero h1 { font-size:clamp(3.15rem,11.8vw,5.5rem); }
+  .feature-grid,.showcase { grid-template-columns:1fr; }
+  .case-visual { min-height:195px; }
+}
+
 </style>
 </head>
 <body>
@@ -183,24 +241,64 @@ dialog::backdrop { background:#050703d9; }
 <header class="site-head">
   <nav class="nav wrap" aria-label="Navegación principal">
     <a class="logo" href="#inicio" aria-label="Stiven Galván, inicio"><span class="monogram" aria-hidden="true">SG</span><span class="name">Stiven Galván</span></a>
-    <div class="nav-links"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a class="nav-contact" href="#contacto">Contacto</a></div>
+    <div class="nav-links"><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Servicios</a><a class="nav-contact" href="#contacto">Contacto</a></div>
   </nav>
 </header>
 <main id="inicio">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="scenery" id="scenery" aria-hidden="true"><div class="fallback"><i></i><i></i><i></i></div></div>
+    <div class="scenery" id="scenery" aria-hidden="true"><div class="fallback"><i></i><i></i><i></i></div><canvas id="studio-render" hidden></canvas></div>
     <div class="loader" id="loader" hidden><span id="load-label">Preparando la escena 3D</span><progress id="load-progress" aria-labelledby="load-label" max="100" value="0"></progress></div>
     <div class="hero-frame wrap">
       <p class="eyebrow">Stiven Galván · Zipaquirá, Colombia</p>
-      <h1 id="hero-title">De la idea a algo<span>que funciona.</span></h1>
-      <p class="hero-copy">Desarrollo sitios web para captar clientes, automatizo tareas de tu equipo y creo piezas visuales para tus campañas.</p>
-      <div class="actions"><a class="button" href="#proyectos">Explorar proyectos</a><a class="button alt" href="#contacto">Hablemos de tu idea</a></div>
+      <h1 id="hero-title">Diseño y construyo<span>software útil.</span></h1>
+      <p class="hero-copy">Desarrollo aplicaciones y sitios web para negocios y equipos que quieren atender mejor, reducir tareas manuales y tener sus datos en orden.</p>
+      <div class="actions"><a class="button" href="#proyectos">Ver mi trabajo</a><a class="button alt" href="#contacto">Cuéntame tu idea</a></div>
     </div>
   </section>
-  <div class="band"><div class="wrap"><span>Desarrollo web</span><span>Automatización de procesos</span><span>Dirección visual con IA</span></div></div>
+  
+  <section class="section work" id="proyectos" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow">Proyectos reales</p><h2 id="work-title">Software en práctica.</h2></div>
+        <p>Cuatro proyectos de desarrollo web, automatización y aplicaciones móviles. Las vistas del portafolio usan datos de ejemplo.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="case-visual orientation" aria-label="Ejemplo de seguimiento de una remisión">
+            <div class="product-window">
+              <div class="product-top"><span>Orientación escolar</span><span>Seguimiento</span></div>
+              <div class="product-flow"><span>Remisión</span><span>Revisión</span><strong>Seguimiento</strong></div>
+              <div class="product-entry"><span>Entrevista</span><span>Agendada</span></div>
+              <div class="product-entry"><span>Plan de apoyo</span><span>En revisión</span></div>
+            </div>
+          </div>
+          <div class="feature-body"><p class="tag">Plataforma web · Supabase</p><h3>Orientación escolar</h3><p>Centraliza remisiones, entrevistas y seguimiento en un historial, con permisos según el rol del usuario.</p><a class="text-link" href="#demo-nexo" data-demo="nexo">Probar un flujo similar en Mesa Nexo</a></div>
+        </article>
+        <article class="feature">
+          <div class="case-visual assessment" aria-label="Ejemplo de un informe de admisión">
+            <div class="product-window report">
+              <div class="product-top"><span>Informe de admisión</span><span>Ejemplo</span></div>
+              <div class="report-result"><b>75%</b><span>Respuestas correctas</span></div>
+              <div class="report-area"><span>Lectura</span><i style="--score:71%"></i></div>
+              <div class="report-area"><span>Matemáticas</span><i style="--score:79%"></i></div>
+            </div>
+          </div>
+          <div class="feature-body"><p class="tag">Automatización · Informes PDF</p><h3>Calificador de admisión</h3><p>Procesa respuestas y prepara un informe por áreas con resultados y ejercicios de refuerzo para revisión.</p><a class="text-link" href="https://github.com/Stiven-Galvan/calificador-admisiones-liceo-frances">Ver repositorio</a></div>
+        </article>
+        <article class="feature feature-compact"><div class="feature-body"><p class="tag">Desarrollo web</p><h3>Formulario de admisiones</h3><p>Recoge las solicitudes y organiza la información que revisa el equipo de admisiones.</p><a class="text-link" href="#demo-atlas" data-demo="atlas">Probar un registro de ejemplo</a></div></article>
+        <article class="feature feature-compact"><div class="feature-body"><p class="tag">Aplicación móvil · Expo y Supabase</p><h3>FocusApp</h3><p>Reúne agenda, tareas y recordatorios en una aplicación de organización personal.</p></div></article>
+      </div>
+      <div class="demo-heading" id="demos"><h3>Demos interactivas</h3><p>Registra un cupo, descarga una pieza de campaña o resuelve una solicitud.</p></div>
+      <div class="showcase">
+        <article class="card"><figure class="art art-atlas" aria-hidden="true"><i class="court"></i><i class="ball"></i></figure><div class="card-body"><span class="tag">Inscripciones web</span><h3>Academia Atlas</h3><p>Registro de cupos por categoría con filtros y exportación a CSV.</p><a class="text-link" href="#demo-atlas" data-demo="atlas">Probar el registro</a></div></article>
+        <article class="card"><figure class="art art-ladera" aria-hidden="true"><i class="pack">LADERA<br>72</i></figure><div class="card-body"><span class="tag">Dirección visual</span><h3>Café Ladera 72</h3><p>Una misma campaña adaptada a portada web, publicación e historia.</p><a class="text-link" href="#demo-ladera" data-demo="ladera">Explorar la campaña</a></div></article>
+        <article class="card"><figure class="art art-nexo" aria-hidden="true"><div class="mini-panel">MESA NEXO<span></span><span></span><span></span></div></figure><div class="card-body"><span class="tag">Automatización interna</span><h3>Mesa Nexo</h3><p>Panel de soporte con búsqueda, estados e historial de solicitudes.</p><a class="text-link" href="#demo-nexo" data-demo="nexo">Abrir el panel</a></div></article>
+      </div>
+    </div>
+  </section>
   <section class="section" id="sobre-mi" aria-labelledby="about-title">
     <div class="wrap">
-      <div class="section-head reveal"><div><p class="eyebrow">Sobre mí</p><h2 id="about-title">Software para el trabajo de todos los días.</h2></div></div>
+      <div class="section-head reveal"><div><h2 id="about-title">Servicios</h2></div></div>
       <div class="about-grid reveal">
         <div class="about-copy"><p>Soy Stiven Galván, técnico auxiliar en Desarrollo de Software. He creado herramientas para inscripciones, calificación de pruebas y seguimiento de casos, además de prototipos móviles y piezas para campañas.</p><p>Empiezo por entender cómo trabajas hoy. A partir de ahí puedo construir una página, un flujo de trabajo o una demo que puedas probar con tu equipo.</p></div>
         <div class="services" aria-label="Servicios">
@@ -220,26 +318,15 @@ dialog::backdrop { background:#050703d9; }
       </div>
     </div>
   </section>
-  <section class="section" id="proyectos" aria-labelledby="work-title">
-    <div class="wrap">
-      <div class="section-head reveal"><div><p class="eyebrow">Proyectos</p><h2 id="work-title">Pruébalos tú mismo.</h2></div><p>Explora tres demos con datos ficticios. Puedes registrar un cupo, descargar una pieza de campaña o resolver una solicitud.</p></div>
-      <div class="showcase reveal">
-        <article class="card"><figure class="art art-atlas" aria-hidden="true"><i class="court"></i><i class="ball"></i></figure><div class="card-body"><span class="tag">Inscripciones web</span><h3>Academia Atlas</h3><p>Registro de cupos por categoría con filtros y exportación a CSV.</p><a class="text-link" href="#demo-atlas" data-demo="atlas">Probar el registro</a></div></article>
-        <article class="card"><figure class="art art-ladera" aria-hidden="true"><i class="pack">LADERA<br>72</i></figure><div class="card-body"><span class="tag">Dirección visual</span><h3>Café Ladera 72</h3><p>Una misma campaña adaptada a portada web, publicación e historia.</p><a class="text-link" href="#demo-ladera" data-demo="ladera">Explorar la campaña</a></div></article>
-        <article class="card"><figure class="art art-nexo" aria-hidden="true"><div class="mini-panel">MESA NEXO<span></span><span></span><span></span></div></figure><div class="card-body"><span class="tag">Automatización interna</span><h3>Mesa Nexo</h3><p>Panel de soporte con búsqueda, estados e historial de solicitudes.</p><a class="text-link" href="#demo-nexo" data-demo="nexo">Abrir el panel</a></div></article>
-      </div>
-      <div class="case-grid reveal" aria-label="Otros proyectos">
-        <article class="case-study"><span class="tag">Desarrollo web</span><h3>Formulario de admisiones</h3><p>Recepción de solicitudes y organización de la información para revisión.</p></article>
-        <article class="case-study"><span class="tag">Automatización</span><h3>Calificador de pruebas</h3><p>Procesamiento de respuestas e informes PDF por área con puntos de refuerzo.</p></article>
-        <article class="case-study"><span class="tag">Software escolar</span><h3>Orientación escolar</h3><p>Gestión de remisiones, observaciones e historial con permisos por rol.</p></article>
-        <article class="case-study"><span class="tag">Desarrollo móvil</span><h3>FocusApp</h3><p>Agenda, tareas y recordatorios en una app con Expo y Supabase.</p></article>
-      </div>
-    </div>
-  </section>
   <section class="section" id="contacto" aria-labelledby="contact-title">
     <div class="wrap contact-grid reveal">
-      <div><p class="eyebrow">Contacto</p><h2 id="contact-title">Hablemos de tu proyecto.</h2><p class="contact-copy">Cuéntame qué quieres resolver y para cuándo lo necesitas. Si ya tienes una referencia o una forma de trabajo, inclúyela en tu mensaje.</p></div>
+      <div><p class="eyebrow">Contacto</p><h2 id="contact-title">¿Qué quieres construir?</h2><p class="contact-copy">Cuéntame qué quieres resolver y para cuándo lo necesitas. Si ya tienes una referencia o una forma de trabajo, inclúyela en tu mensaje.</p></div>
       <div class="contact-form">
+        <div class="brief-topics" aria-label="Temas de consulta">
+          <button type="button" data-topic="una página web" aria-pressed="false">Página web</button>
+          <button type="button" data-topic="automatizar un proceso" aria-pressed="false">Automatización</button>
+          <button type="button" data-topic="piezas visuales para una campaña" aria-pressed="false">Campaña visual</button>
+        </div>
         <label for="message">Tu consulta</label>
         <textarea id="message" rows="5"></textarea>
         <div class="actions"><a class="button" id="whatsapp" href="https://wa.me/573115911019">Abrir WhatsApp</a><a class="button alt" id="email" href="mailto:galvanalejandro32@outlook.com">Abrir correo</a></div>
@@ -294,13 +381,24 @@ function updateContact() {
 }
 message.addEventListener('input', updateContact);
 updateContact();
+function composeBrief(intro) {
+  const current = serviceLine && message.value.startsWith(serviceLine)
+    ? message.value.slice(serviceLine.length)
+    : message.value;
+  serviceLine = intro + '\n';
+  message.value = serviceLine + (current === defaultMessage ? '' : current.trim());
+  updateContact();
+}
+const topics = document.querySelectorAll('[data-topic]');
+topics.forEach(button => button.addEventListener('click', () => {
+  topics.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  composeBrief('Hola, Stiven. Me interesa ' + button.dataset.topic + '.');
+  message.focus();
+}));
 document.querySelectorAll('[data-service]').forEach(link => {
   link.addEventListener('click', () => {
-    const current = message.value.startsWith(serviceLine) ? message.value.slice(serviceLine.length) : message.value;
-    serviceLine = 'Hola, Stiven. Me interesa este servicio: ' + link.dataset.service + '.\n';
-    const details = current === defaultMessage ? '' : current.trim();
-    message.value = serviceLine + details;
-    updateContact();
+    topics.forEach(item => item.setAttribute('aria-pressed','false'));
+    composeBrief('Hola, Stiven. Quiero saber más sobre este servicio: ' + link.dataset.service + '.');
   });
 });
 
@@ -520,9 +618,12 @@ const progress = document.getElementById('load-progress');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const compact = matchMedia('(max-width: 760px), (pointer: coarse)');
 const hero = document.querySelector('.hero');
+const studio = document.getElementById('studio-render');
 const THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.module.min.js';
 
-// The CSS sculpture remains visible until the first WebGL frame succeeds.
+// Render a still from the same trefoil form even on devices without WebGL.
+renderStudio();
+window.addEventListener('resize', renderStudio, {passive:true});
 if (!motion.matches) {
   loader.hidden = false;
   progress.value = 10;
@@ -543,9 +644,124 @@ if (!motion.matches) {
   }
 }
 
+function renderStudio() {
+  const ctx = studio.getContext('2d');
+  if (!ctx) return;
+  const width = scenery.clientWidth;
+  const height = scenery.clientHeight;
+  if (!width || !height) return;
+  const portrait = width <= 630;
+  const ratio = Math.min(devicePixelRatio || 1, 1.4);
+  studio.width = Math.round(width * ratio);
+  studio.height = Math.round(height * ratio);
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  const center = [width*(portrait?.51:.755),portrait?Math.min(height*.245,194):height*.515];
+  const size = portrait ? Math.min(width*.213,105) : Math.min(width*.122,height*.25,225);
+
+  // The still is a perspective projection of a swept trefoil tube.
+  const steps = portrait ? 144 : 204;
+  const sides = portrait ? 14 : 20;
+  const tau = 2*Math.PI;
+  function path(t) {
+    const radius = 1.11 + .44*Math.cos(3*t);
+    return [radius*Math.cos(2*t),radius*Math.sin(2*t),.49*Math.sin(3*t)];
+  }
+  function rotate([x,y,z]) {
+    const a = -.47, b = .38, c = -.52;
+    const y1 = y*Math.cos(a)-z*Math.sin(a);
+    const z1 = y*Math.sin(a)+z*Math.cos(a);
+    const x2 = x*Math.cos(b)+z1*Math.sin(b);
+    const z2 = -x*Math.sin(b)+z1*Math.cos(b);
+    return [x2*Math.cos(c)-y1*Math.sin(c),x2*Math.sin(c)+y1*Math.cos(c),z2];
+  }
+  function project([x,y,z]) {
+    const lens = size*7/(7-z);
+    return [center[0]+x*lens,center[1]-y*lens,z];
+  }
+  function unit([x,y,z]) {
+    const length = Math.hypot(x,y,z) || 1;
+    return [x/length,y/length,z/length];
+  }
+  const cross = (a,b) => [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+  const vertices = Array.from({length:steps},(_,i) => {
+    const t = i*tau/steps;
+    const p = path(t), q = path(t+.001);
+    const tangent = unit(q.map((value,index) => value-p[index]));
+    const normal = unit(cross(tangent,[0,0,1]));
+    const binormal = cross(tangent,normal);
+    return Array.from({length:sides},(_,j) => {
+      const phi = j*tau/sides;
+      const radial = normal.map((value,index) => value*Math.cos(phi)+binormal[index]*Math.sin(phi));
+      return { point:project(rotate(p.map((value,index) => value+.265*radial[index]))), normal:rotate(radial) };
+    });
+  });
+  const faces = [];
+  for (let i=0;i<steps;i+=1) {
+    const next = (i+1)%steps;
+    for (let j=0;j<sides;j+=1) {
+      const side = (j+1)%sides;
+      const corners = [vertices[i][j],vertices[next][j],vertices[next][side],vertices[i][side]];
+      const normal = unit([0,1,2].map(axis => corners.reduce((sum,corner) => sum+corner.normal[axis],0)));
+      if (normal[2] < -.19) continue;
+      const points = corners.map(corner => corner.point);
+      faces.push({points,normal,depth:points.reduce((sum,point) => sum+point[2],0)*.25});
+    }
+  }
+  faces.sort((a,b) => a.depth-b.depth);
+
+  const aura = ctx.createRadialGradient(center[0],center[1],0,center[0],center[1],size*2.5);
+  aura.addColorStop(0,'#bed74243');
+  aura.addColorStop(.58,'#809d2430');
+  aura.addColorStop(1,'#89b32900');
+  ctx.fillStyle = aura;
+  ctx.fillRect(0,0,width,height);
+
+  // A fine, inclined orbit crosses in front of the metal only on its near side.
+  const orbit = Array.from({length:124},(_,i) => {
+    const t = i*tau/123;
+    return project(rotate([2.04*Math.cos(t),1.15*Math.sin(t),-.75*Math.sin(t)]));
+  });
+  function paintOrbit(front) {
+    ctx.lineWidth = front ? 1.1 : .8;
+    for (let i=1;i<orbit.length;i+=1) {
+      const a = orbit[i-1], b = orbit[i];
+      if ((a[2]+b[2]> 1.2) !== front) continue;
+      ctx.strokeStyle = front ? '#dfff7fc4' : '#b4d65266';
+      ctx.beginPath();
+      ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]);
+      ctx.stroke();
+    }
+  }
+  paintOrbit(false);
+  for (const {points,normal,depth} of faces) {
+    const [nx,ny,nz] = normal;
+    const softbox = Math.pow(Math.max(0,-.43*nx+.67*ny+.59*nz),5);
+    const brightStrip = Math.exp(-Math.pow((nx+.26+.28*ny)*6.5,2)) * Math.max(0,nz);
+    const lime = Math.pow(Math.max(0,.75*nx-.34*ny+.53*nz),5);
+    const base = 21 + Math.max(0,.43*ny+.33*nz)*67 + 101*softbox + 61*brightStrip + 10*depth;
+    const color = 'rgb('+Math.round(base+89*lime)+','+Math.round(base+111*lime)+','+Math.round(base*.92+23*lime)+')';
+    ctx.beginPath();
+    ctx.moveTo(points[0][0],points[0][1]);
+    for (const point of points.slice(1)) ctx.lineTo(point[0],point[1]);
+    ctx.closePath();
+    ctx.fillStyle = ctx.strokeStyle = color;
+    ctx.lineWidth = .78;
+    ctx.fill();
+    ctx.stroke();
+  }
+  paintOrbit(true);
+  studio.hidden = false;
+  scenery.classList.add('has-still');
+}
+
+
 function createScene(T) {
   const small = compact.matches;
-  const renderer = new T.WebGLRenderer({antialias:!small,alpha:false,powerPreference:'high-performance'});
+  const canvas = document.createElement('canvas');
+  const options = {antialias:!small,alpha:false,powerPreference:'high-performance'};
+  const context = canvas.getContext('webgl2',options) || canvas.getContext('webgl',options);
+  if (!context) throw new Error('WebGL no disponible');
+  const renderer = new T.WebGLRenderer({canvas,context,...options});
   renderer.setPixelRatio(Math.min(devicePixelRatio,small?1:1.35));
   renderer.outputColorSpace = T.SRGBColorSpace;
   renderer.toneMapping = T.ACESFilmicToneMapping;
@@ -588,12 +804,12 @@ function createScene(T) {
   const sculpture = new T.Group();
   scene.add(sculpture);
   const titanium = new T.MeshPhysicalMaterial({
-    color:0x8c9780,metalness:.93,roughness:.27,clearcoat:1,clearcoatRoughness:.16,envMapIntensity:1.58
+    color:0xa3aca6,metalness:.91,roughness:.24,clearcoat:1,clearcoatRoughness:.16,envMapIntensity:1.58
   });
   const inlay = new T.MeshPhysicalMaterial({
     color:0xc6fc46,emissive:0x8cba20,emissiveIntensity:.19,metalness:.38,roughness:.26,clearcoat:.85
   });
-  const core = new T.Mesh(new T.TorusKnotGeometry(1.22,.26,small?104:200,small?12:20,2,3),titanium);
+  const core = new T.Mesh(new T.TorusKnotGeometry(1.22,.32,small?104:200,small?12:22,2,3),titanium);
   core.rotation.set(.3,.02,-.57);
   core.castShadow = true;
   sculpture.add(core);
@@ -747,7 +963,7 @@ function createScene(T) {
 
     const portrait = width <= 630;
     const objectSize = portrait ? .73 : Math.min(1.24,camera.aspect*.76);
-    const heroX = portrait ? 0 : Math.min(3.1,camera.aspect*1.51);
+    const heroX = portrait ? 0 : Math.min(3.6,camera.aspect*1.70);
     const heroY = portrait ? height > 760 ? 1.85 : 1.52 : -.18;
     sculpture.position.set(lerp(heroX,-heroX*.72,progress),heroY + Math.sin(time*.85)*.11 - progress*.32,0);
     const scale = objectSize*(1+(focused?.045:0));
